@@ -51,7 +51,8 @@ not an engineer — explain engineering concepts briefly when they first appear.
   (https://app.notion.com/p/408983089a9981a781b9c20f257a1e22): brief, teardowns,
   positioning, personas, messaging house, tone of voice, Copy Deck, Ideas &
   Opportunities (discovery backlog), Sprint Log.
-- Committed work: GitHub Issues (once the repo is pushed).
+- Repo: https://github.com/elenagutina/gotomarketing-site (private). Committed
+  work lives in its GitHub Issues; `gh` CLI is signed in as elenagutina.
 - Wireframes: Figma (low-fi only).
 
 ## Domain and email — critical
