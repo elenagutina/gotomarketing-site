@@ -1,0 +1,80 @@
+# Decision log
+
+Lightweight record of why the site works the way it does. Newest at the bottom.
+
+## 2026-10-29 — One brand, one site, segment landing page for BWB
+
+Light theme with a calm developer look: dev touches (monospace labels, subtle grid,
+changelog-style dates) are accents, not the whole surface. The BWB lifecycle offer
+gets its own warmer landing page in the same design.
+**Why:** DevTools/AI credibility and an approachable B2C offer without running two
+brands. The AI shift becomes a copy change, not a redesign.
+
+## 2026-10-29 — Sitemap v0
+
+`/`, `/services`, `/lifecycle`, `/work`, `/writing`, `/about`, `/book`; later
+`/library` and `/speaking`. Case studies, posts, templates and talks are each a
+content type from day one.
+**Why:** future sections get added as content, not as a rebuild.
+
+## 2026-10-29 — Stack: Astro + GitHub + Netlify, Calendly embed
+
+**Why:** a content site with no app logic; Astro gives fast static pages and
+Markdown content. Netlify gives auto-deploys and branch previews (the real-world
+PR workflow). Next.js is heavier than needed; Framer/Webflow would skip the
+software-building experience.
+
+## 2026-10-29 — Artefacts
+
+Do: brief, light reference teardown, sitemap, light user flow, design system as a
+living page in the site, tech decision log, light SEO/analytics plan, a11y/perf QA,
+launch checklist, measurement plan.
+Low-fi wireframes in Figma (for the experience; not pixel-perfect).
+Positioning & Messaging, copy deck and tone of voice done in Notion using B2B SaaS
+PMM frameworks.
+Skip: static mood board (replaced by 2–3 coded homepage directions), hi-fi mockups.
+**Why:** keep the artefacts that inform decisions; drop the ones AI makes cheaper
+to do as real code.
+
+## 2026-10-29 — DNS stays at GoDaddy; only website records change
+
+Google Workspace email runs on this domain. Nameservers and all email records
+(MX, SPF, verification TXT) stay untouched. At go-live only the apex A record and
+the `www` CNAME are pointed to Netlify.
+**Why:** moving DNS to Netlify is the common way people break their email.
+
+## 2026-10-29 — Release 1 (BWB) goes live on the real domain by 2026-11-19
+
+`/lifecycle`, a lite Home, About and Book live on gotomarketing.co.uk for the BWB
+outreach.
+**Why:** sending founders to a `*.netlify.app` URL undermines credibility. This
+pulls the domain connection forward into week 3.
+
+## 2026-10-29 — Brand: Gotomarketing, with the ByteForge 8-bytes mark
+
+The brand and trading name is Gotomarketing, matching the domain and email. The
+8-bytes symbol from the unlaunched ByteForge brand carries over (originals in
+`brand/source-byteforge/`). The wordmark is reset to "Gotomarketing" in Montserrat.
+Starting palette: navy `#00112C` for text, purple `#7C419D` as the accent, on a
+light background.
+**Why:** one name across domain, email and brand. The mark means "built for
+developers", not "ByteForge", so it survives the rename, and its up-right
+diagonal reads as forward motion.
+
+## 2026-10-29 — Brand guide is a living page; the PDF is a snapshot
+
+`brand/guide.html` is the source of truth. PDFs in `brand/exports/` are dated,
+versioned prints of it. v0.1 adds Inter (body) and JetBrains Mono (dev touches) as
+provisional fonts, plus light-theme neutrals and lavender tints. v1.0 is due at the
+end of Sprint 2. Later it becomes a live `/brand` page, and possibly a Figma
+version.
+**Why:** a one-off PDF goes stale; a page built on the same design tokens as the
+site can't drift from it.
+
+## 2026-10-29 — Fonts: Montserrat, Inter, JetBrains Mono (brand guide v0.2)
+
+Montserrat for headings, Inter for body text and UI, JetBrains Mono for the dev
+touches (labels, tags, dates), all from Google Fonts.
+**Why:** Montserrat keeps the brand link to the mark. Inter reads better at small
+sizes and matches the original ByteForge website mock-up. A monospace font
+carries the developer feel without turning the site into a terminal.

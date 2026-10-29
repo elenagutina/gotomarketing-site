@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gotomarketing Brand Guide</title>
+<!--
+  Source of truth for the Gotomarketing brand.
+  PDF snapshots in brand/exports/ are printed from this file.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  /* Design tokens: these names become the website's CSS variables. */
+  :root {
+    --ink: #00112C;
+    --purple-700: #7C419D;
+    --violet-500: #8A55E0;
+    --lavender-300: #C4A8E6;
+    --lavender-200: #DCCBF0;
+    --lavender-100: #EFE7F8;
+    --lavender-50: #F7F3FC;
+    --slate: #5B6170;
+    --line: #E4E4EC;
+    --paper: #FAFAFC;
+    --white: #FFFFFF;
+    --gradient-mark: linear-gradient(225deg, #7C419D 0%, #8A55E0 100%);
+
+    --font-display: "Montserrat", system-ui, sans-serif;
+    --font-body: "Inter", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  }
+
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: #D9D9E0;
+    color: var(--ink);
+    font: 400 13px/1.55 var(--font-body);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    width: 297mm; height: 210mm;
+    margin: 24px auto;
+    padding: 16mm 20mm 14mm;
+    background: var(--white);
+    box-shadow: 0 2px 12px rgba(0, 17, 44, .12);
+    position: relative; overflow: hidden;
+    page-break-after: always; break-after: page;
+    display: flex; flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+
+  .bar {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font: 500 10px/1 var(--font-mono); letter-spacing: .04em; color: var(--slate);
+    border-bottom: 1px solid var(--line); padding-bottom: 10px; margin-bottom: 26px;
+  }
+  .bar b { color: var(--purple-700); font-weight: 500; }
+  .foot {
+    margin-top: auto; padding-top: 10px;
+    display: flex; justify-content: space-between;
+    font: 400 9px/1 var(--font-mono); color: var(--slate);
+  }
+
+  h1, h2, h3 { font-family: var(--font-display); margin: 0; letter-spacing: -.01em; }
+  h1 { font-size: 46px; font-weight: 700; line-height: 1.08; }
+  h2 { font-size: 30px; font-weight: 700; line-height: 1.15; margin-bottom: 8px; }
+  h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+  p { margin: 0 0 8px; }
+  .lede { font-size: 15px; color: var(--slate); max-width: 640px; margin-bottom: 22px; }
+  .mono { font-family: var(--font-mono); }
+  .label { font: 500 10px/1.3 var(--font-mono); color: var(--slate); letter-spacing: .03em; }
+  .tag {
+    display: inline-block; font: 500 9px/1 var(--font-mono);
+    padding: 4px 6px; border-radius: 3px; vertical-align: middle;
+  }
+  .tag.ok { background: #E6F4EA; color: #1E6B34; }
+  .tag.prov { background: #FFF4D6; color: #7A5600; }
+  .tag.new { background: var(--lavender-100); color: var(--purple-700); }
+  ul { margin: 0; padding-left: 16px; }
+  li { margin-bottom: 4px; }
+  a { color: var(--purple-700); }
+
+  .grid { display: grid; gap: 18px; }
+  .g2 { grid-template-columns: 1fr 1fr; }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g4 { grid-template-columns: repeat(4, 1fr); }
+  .card { border: 1px solid var(--line); border-radius: 8px; padding: 16px; }
+  .card.soft { background: var(--paper); border-color: transparent; }
+
+  /* Logo lockup: mark + wordmark. Sized off the wordmark's font size. */
+  .lockup { display: inline-flex; align-items: center; gap: .5em; font: 700 var(--fs, 40px)/1 var(--font-display); color: var(--ink); letter-spacing: -.015em; }
+  .lockup img { height: 1.55em; width: auto; display: block; }
+  .lockup.on-dark { color: var(--white); }
+
+  .pattern { background: url(logo/pattern-tile.svg) repeat; background-size: 72px; }
+
+  /* Cover */
+  .cover { padding: 0; }
+  .cover .inner { padding: 20mm; display: flex; flex-direction: column; height: 100%; }
+  .cover .bg { position: absolute; inset: 0 0 0 52%; opacity: .9; }
+  .cover h1 { margin-top: auto; }
+  .cover .meta { font: 500 11px/1.6 var(--font-mono); color: var(--slate); margin-top: 14px; }
+
+  /* Contents */
+  .toc { columns: 2; column-gap: 40px; font-size: 14px; }
+  .toc div { display: flex; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line); break-inside: avoid; }
+  .toc span { font-family: var(--font-mono); color: var(--purple-700); width: 24px; }
+
+  /* Name */
+  .name-row { display: grid; grid-template-columns: 200px 1fr; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .name-row .x { color: #B3261E; text-decoration: line-through; }
+
+  /* Clear space */
+  .clearspace { position: relative; display: inline-block; padding: 46px 52px; border: 1px dashed #A9A9B8; }
+  .clearspace .g { position: absolute; font: 700 46px/1 var(--font-display); color: #E7E7EE; }
+
+  /* Logo versions */
+  .tile { border-radius: 8px; height: 150px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); }
+  .tile.dark { background: var(--ink); border-color: var(--ink); }
+  .tile.purple { background: var(--purple-700); border-color: var(--purple-700); }
+  .avatar { width: 96px; height: 96px; border-radius: 50%; background: var(--white); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; }
+  .avatar img { width: 58%; }
+
+  /* Misuse */
+  .misuse .tile { height: 110px; overflow: hidden; }
+  .misuse .cap { font-size: 11px; margin-top: 6px; }
+  .misuse .cap::before { content: "✕ "; color: #B3261E; font-weight: 600; }
+
+  /* Colour */
+  .sw { border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+  .sw .chip { height: 86px; }
+  .sw .info { padding: 10px 12px; font-size: 11px; }
+  .sw .info b { display: block; font-size: 13px; margin-bottom: 2px; }
+  .tints { display: flex; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); }
+  .tints div { flex: 1; height: 54px; padding: 6px 8px; font: 500 9px/1.3 var(--font-mono); display: flex; align-items: flex-end; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th { text-align: left; font: 500 10px/1.3 var(--font-mono); color: var(--slate); padding: 6px 8px; border-bottom: 1px solid var(--ink); }
+  td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  .pair { display: inline-block; padding: 3px 8px; border-radius: 4px; font-weight: 600; font-size: 11px; }
+
+  /* Type */
+  .specimen { font-size: 52px; line-height: 1; margin: 8px 0 10px; }
+  .scale div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid var(--line); }
+
+  /* Dev touches */
+  .code-label { font: 500 11px/1 var(--font-mono); color: var(--purple-700); }
+  .changelog-row { display: grid; grid-template-columns: 90px 50px 1fr; gap: 10px; font-size: 12px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .changelog-row .mono { color: var(--slate); font-size: 11px; }
+
+  /* Applications */
+  .mock { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--white); }
+  .mock .nav { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  .mock .nav nav { display: flex; gap: 14px; font-size: 11px; align-items: center; }
+  .btn { background: var(--purple-700); color: var(--white); border-radius: 6px; padding: 6px 10px; font-weight: 600; font-size: 11px; }
+  .banner { height: 96px; position: relative; display: flex; align-items: center; padding: 0 20px; }
+  .ph { background: repeating-linear-gradient(135deg, var(--paper) 0 8px, #F0F0F5 8px 16px); border: 1px dashed #C9C9D6; display: flex; align-items: center; justify-content: center; font: 500 9px/1.3 var(--font-mono); color: var(--slate); text-align: center; }
+
+  /* Print last so it wins over the screen styles above.
+     209mm, not 210mm: Chrome's A4 is a hair under 210mm and a full-height page spills over. */
+  @media print {
+    body { background: var(--white); }
+    .page { margin: 0; box-shadow: none; height: 209mm; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 01 Cover -->
+<section class="page cover">
+  <div class="bg pattern"></div>
+  <div class="inner">
+    <div class="lockup" style="--fs: 30px"><img src="logo/mark.svg" alt="">Gotomarketing</div>
+    <h1>Brand Guide</h1>
+    <div class="meta">v0.2 · draft · 2026-10-29<br>Supersedes the ByteForge brandbook (Jan 2025)</div>
+  </div>
+</section>
+
+<!-- 02 Contents -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 00 · how to use this guide</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <h2>How to use this guide</h2>
+  <p class="lede">This guide is a snapshot. The source of truth is <span class="mono">brand/guide.html</span> in the website repo, which will also become a live <span class="mono">/brand</span> page. Colours and fonts here are the same design tokens the website uses, so the site and the guide can't drift apart.</p>
+  <div class="grid g2" style="gap: 40px">
+    <div class="toc">
+      <div><span>01</span>Name</div>
+      <div><span>02</span>Logo</div>
+      <div><span>03</span>Logo versions</div>
+      <div><span>04</span>Logo misuse</div>
+      <div><span>05</span>Colour</div>
+      <div><span>06</span>Colour in use &amp; contrast</div>
+      <div><span>07</span>Typography</div>
+      <div><span>08</span>Dev touches &amp; pattern</div>
+      <div><span>09</span>Imagery</div>
+      <div><span>10</span>Applications</div>
+      <div><span>11</span>Voice &amp; essence</div>
+      <div><span>12</span>Changelog</div>
+    </div>
+    <div>
+      <h3>Status labels</h3>
+      <p><span class="tag ok">final</span> agreed and ready to use</p>
+      <p><span class="tag prov">provisional</span> usable now, to be confirmed in Sprint 2</p>
+      <p><span class="tag new">new</span> not in the ByteForge brandbook</p>
+      <h3 style="margin-top: 18px">Roadmap</h3>
+      <p><b>v0.2</b> (this): logo, colour and type locked enough to wireframe.<br>
+      <b>v1.0</b> (end of Sprint 2, 2026-11-11): final wordmark from Figma, confirmed tokens, voice from the positioning work.</p>
+    </div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>02</span></div>
+</section>
+
+<!-- 03 Name -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 01 · name</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <h2>Name <span class="tag ok">final</span></h2>
+  <p class="lede">One name across the domain, email and brand. It's one word with a capital G in sentences. The domain is always lowercase.</p>
+  <div>
+    <div class="name-row"><span class="label">IN SENTENCES</span><span><b>Gotomarketing</b> helps B2B SaaS and DevTools companies…</span></div>
+    <div class="name-row"><span class="label">DOMAIN &amp; EMAIL</span><span class="mono">gotomarketing.co.uk · elena@gotomarketing.co.uk</span></div>
+    <div class="name-row"><span class="label">LEGAL LINE</span><span>Gotomarketing is the trading name of [legal name], sole trader. [UK service address]</span></div>
+    <div class="name-row"><span class="label">ON DOCUMENTS</span><span>[Legal name] t/a Gotomarketing (invoices, contracts, letters)</span></div>
+    <div class="name-row"><span class="label">NEVER</span><span><span class="x">GoToMarketing</span> &nbsp; <span class="x">Go To Marketing</span> &nbsp; <span class="x">GTM</span> (as the name) &nbsp; <span class="x">ByteForge</span></span></div>
+  </div>
+  <p class="label" style="margin-top: 16px">WHY: "Go To Marketing" and camel case read as the generic term "go-to-market", which weakens recall and any future trademark.</p>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>03</span></div>
+</section>
+
+<!-- 04 Logo -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 02 · logo</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <div class="grid g2" style="grid-template-columns: 1.15fr 1fr; gap: 36px; flex: 1">
+    <div>
+      <h2>Logo</h2>
+      <p class="lede">The mark is eight bytes: pixel squares climbing to the upper right. It says "built for developers" and "forward motion". It carries over from ByteForge unchanged.</p>
+      <h3>Mark <span class="tag ok">final</span></h3>
+      <p>Eight squares in a violet-to-purple gradient (#8A55E0 → #7C419D). Never redraw it; use the files in <span class="mono">brand/logo/</span>.</p>
+      <h3 style="margin-top: 14px">Wordmark <span class="tag prov">provisional</span></h3>
+      <p>"Gotomarketing" set in Montserrat Bold, Ink colour. The final wordmark will be outlined and tuned in Figma in Sprint 2. Until then, use the lockup on this page.</p>
+      <h3 style="margin-top: 14px">Clear space</h3>
+      <p>Keep a clear zone the height of the wordmark's capital <b>G</b> on all four sides. Nothing else (text, images, edges) goes inside it.</p>
+    </div>
+    <div style="display: flex; align-items: center; justify-content: center">
+      <div class="clearspace">
+        <span class="g" style="top: 0; left: 50%; transform: translateX(-50%)">G</span>
+        <span class="g" style="bottom: 0; left: 50%; transform: translateX(-50%)">G</span>
+        <span class="g" style="left: 4px; top: 50%; transform: translateY(-50%)">G</span>
+        <span class="g" style="right: 4px; top: 50%; transform: translateY(-50%)">G</span>
+        <div class="lockup" style="--fs: 34px; position: relative"><img src="logo/mark.svg" alt="">Gotomarketing</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>04</span></div>
+</section>
+
+<!-- 05 Logo versions -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 03 · logo versions</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <h2>Logo versions</h2>
+  <p class="lede">Default to the full-colour lockup on a light background. The site is light-first; dark versions are for the rare dark surface.</p>
+  <div class="grid g3">
+    <div><div class="tile"><div class="lockup" style="--fs: 24px"><img src="logo/mark.svg" alt="">Gotomarketing</div></div><p class="label" style="margin-top: 6px">PRIMARY · light backgrounds</p></div>
+    <div><div class="tile dark"><div class="lockup on-dark" style="--fs: 24px"><img src="logo/mark.svg" alt="">Gotomarketing</div></div><p class="label" style="margin-top: 6px">ON INK · dark surfaces</p></div>
+    <div><div class="tile purple"><div class="lockup mono-white on-dark" style="--fs: 24px"><img src="logo/mark-white.svg" alt="">Gotomarketing</div></div><p class="label" style="margin-top: 6px">WHITE · on Purple 700 only</p></div>
+  </div>
+  <div class="grid g4" style="margin-top: 18px; align-items: start">
+    <div><div class="tile" style="height: 120px"><div class="lockup mono-ink" style="--fs: 18px"><img src="logo/mark-ink.svg" alt="">Gotomarketing</div></div><p class="label" style="margin-top: 6px">ONE-COLOUR INK · fax-proof contexts, embossing</p></div>
+    <div><div class="tile" style="height: 120px"><img src="logo/mark.svg" alt="" style="height: 64px"></div><p class="label" style="margin-top: 6px">MARK ALONE · favicon, app icons, small spaces</p></div>
+    <div><div class="tile" style="height: 120px; background: var(--paper)"><div class="avatar"><img src="logo/mark.svg" alt=""></div></div><p class="label" style="margin-top: 6px">AVATAR · company pages; personal profiles use Elena's photo</p></div>
+    <div class="card soft">
+      <h3>Minimum sizes</h3>
+      <p class="mono" style="font-size: 11px">lockup ≥ 120 px wide<br>mark ≥ 16 px (favicon)<br>print lockup ≥ 30 mm</p>
+    </div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>05</span></div>
+</section>
+
+<!-- 06 Misuse -->
+<section class="page misuse">
+  <div class="bar"><span><b>//</b> 04 · logo misuse</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <h2>Logo misuse</h2>
+  <p class="lede">If it isn't one of the versions on the previous page, don't use it.</p>
+  <div class="grid g3" style="row-gap: 22px">
+    <div><div class="tile"><div class="lockup" style="--fs: 20px; transform: scaleX(1.45)"><img src="logo/mark.svg" alt="">Gotomarketing</div></div><p class="cap">Don't stretch or squash it</p></div>
+    <div><div class="tile"><div class="lockup" style="--fs: 20px; filter: hue-rotate(110deg)"><img src="logo/mark.svg" alt="">Gotomarketing</div></div><p class="cap">Don't recolour the mark</p></div>
+    <div><div class="tile"><div class="lockup" style="--fs: 20px; transform: rotate(-10deg)"><img src="logo/mark.svg" alt="">Gotomarketing</div></div><p class="cap">Don't rotate it</p></div>
+    <div><div class="tile"><div class="lockup" style="--fs: 20px; filter: drop-shadow(3px 4px 3px rgba(0,0,0,.45))"><img src="logo/mark.svg" alt="">Gotomarketing</div></div><p class="cap">No shadows, glows or effects</p></div>
+    <div><div class="tile" style="background: repeating-linear-gradient(45deg, #F2A65A 0 14px, #6FB7C9 14px 28px, #EDE07A 28px 42px)"><div class="lockup" style="--fs: 20px"><img src="logo/mark.svg" alt="">Gotomarketing</div></div><p class="cap">Not on busy photos or patterns</p></div>
+    <div><div class="tile"><div class="lockup" style="--fs: 20px"><img src="logo/mark.svg" alt="">ByteForge</div></div><p class="cap">Never with the old name</p></div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>06</span></div>
+</section>
+
+<!-- 07 Colour -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 05 · colour</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <h2>Colour <span class="tag ok">core</span> <span class="tag new">light-first</span></h2>
+  <p class="lede">Ink and Purple come from the ByteForge brandbook. The neutrals and lavender tints are new, so the system works on a light site.</p>
+  <div class="grid g4">
+    <div class="sw"><div class="chip" style="background: var(--ink)"></div><div class="info"><b>Ink</b><span class="mono">#00112C · 0/17/44</span><br>Text, headings, logo</div></div>
+    <div class="sw"><div class="chip" style="background: var(--purple-700)"></div><div class="info"><b>Purple 700</b><span class="mono">#7C419D · 124/65/157</span><br>Primary accent: buttons, links</div></div>
+    <div class="sw"><div class="chip" style="background: var(--violet-500)"></div><div class="info"><b>Violet 500</b><span class="mono">#8A55E0 · 138/85/224</span><br>Highlights, large text, the mark</div></div>
+    <div class="sw"><div class="chip" style="background: var(--gradient-mark)"></div><div class="info"><b>Mark gradient</b><span class="mono">#8A55E0 → #7C419D</span><br>The mark only. Not for backgrounds</div></div>
+  </div>
+  <h3 style="margin-top: 20px">Lavender tints <span class="tag new">new</span></h3>
+  <div class="tints">
+    <div style="background: var(--lavender-300)">300 · #C4A8E6</div>
+    <div style="background: var(--lavender-200)">200 · #DCCBF0</div>
+    <div style="background: var(--lavender-100)">100 · #EFE7F8</div>
+    <div style="background: var(--lavender-50)">50 · #F7F3FC</div>
+  </div>
+  <h3 style="margin-top: 16px">Neutrals <span class="tag new">new</span></h3>
+  <div class="tints">
+    <div style="background: var(--slate); color: var(--white)">Slate · #5B6170</div>
+    <div style="background: var(--line)">Line · #E4E4EC</div>
+    <div style="background: var(--paper)">Paper · #FAFAFC</div>
+    <div style="background: var(--white)">White · #FFFFFF</div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>07</span></div>
+</section>
+
+<!-- 08 Colour in use -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 06 · colour in use &amp; contrast</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <div class="grid g2" style="grid-template-columns: 1fr 1.1fr; gap: 36px">
+    <div>
+      <h2>Colour in use</h2>
+      <p class="lede">Mostly white and Ink, with purple used sparingly so it means "click here".</p>
+      <div style="display: flex; height: 26px; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); margin-bottom: 8px">
+        <div style="flex: 60; background: var(--white)"></div>
+        <div style="flex: 20; background: var(--paper)"></div>
+        <div style="flex: 10; background: var(--ink)"></div>
+        <div style="flex: 6; background: var(--lavender-100)"></div>
+        <div style="flex: 4; background: var(--purple-700)"></div>
+      </div>
+      <p class="label">≈ 60 WHITE · 20 PAPER · 10 INK · 6 LAVENDER · 4 PURPLE</p>
+      <h3 style="margin-top: 18px">The /lifecycle dial</h3>
+      <p>The BWB page uses the same palette, turned warmer: more Lavender 50–100 surfaces, softer section breaks and real Shopify/Klaviyo screens. Same brand, friendlier volume.</p>
+    </div>
+    <div>
+      <h3>Contrast (WCAG 2.2)</h3>
+      <p class="label" style="margin-bottom: 8px">AA NEEDS 4.5:1 FOR BODY TEXT, 3:1 FOR LARGE TEXT (≥ 24 PX)</p>
+      <table>
+        <tr><th>PAIR</th><th>RATIO</th><th>USE</th></tr>
+        <tr><td><span class="pair" style="color: var(--ink); background: var(--white); border: 1px solid var(--line)">Ink on White</span></td><td class="mono">18.8:1</td><td>All text <span class="tag ok">AAA</span></td></tr>
+        <tr><td><span class="pair" style="color: var(--ink); background: var(--lavender-100)">Ink on Lavender 100</span></td><td class="mono">15.6:1</td><td>All text <span class="tag ok">AAA</span></td></tr>
+        <tr><td><span class="pair" style="color: var(--white); background: var(--purple-700)">White on Purple 700</span></td><td class="mono">6.8:1</td><td>Buttons <span class="tag ok">AA</span></td></tr>
+        <tr><td><span class="pair" style="color: var(--purple-700); background: var(--white); border: 1px solid var(--line)">Purple 700 on White</span></td><td class="mono">6.8:1</td><td>Links <span class="tag ok">AA</span></td></tr>
+        <tr><td><span class="pair" style="color: var(--slate); background: var(--white); border: 1px solid var(--line)">Slate on White</span></td><td class="mono">6.2:1</td><td>Secondary text <span class="tag ok">AA</span></td></tr>
+        <tr><td><span class="pair" style="color: var(--violet-500); background: var(--white); border: 1px solid var(--line)">Violet 500 on White</span></td><td class="mono">4.7:1</td><td>Large text &amp; accents only</td></tr>
+        <tr><td><span class="pair" style="color: var(--lavender-200); background: var(--white); border: 1px solid var(--line)">Lavender 200 on White</span></td><td class="mono">1.5:1</td><td>Decoration only, never text</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>08</span></div>
+</section>
+
+<!-- 09 Typography -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 07 · typography</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <h2>Typography</h2>
+  <p class="lede">Three free Google Fonts, each with one job. Montserrat carries the brand over from ByteForge; Inter and JetBrains Mono are new.</p>
+  <div class="grid g3">
+    <div class="card">
+      <p class="label">DISPLAY · HEADINGS <span class="tag ok">final</span></p>
+      <div class="specimen" style="font-family: var(--font-display); font-weight: 700">Aa</div>
+      <h3>Montserrat</h3>
+      <p>Bold 700 for headlines, SemiBold 600 for sub-heads. Sentence case: no all-caps headlines.</p>
+    </div>
+    <div class="card">
+      <p class="label">BODY <span class="tag ok">final</span> <span class="tag new">new</span></p>
+      <div class="specimen" style="font-family: var(--font-body)">Aa</div>
+      <h3 style="font-family: var(--font-body)">Inter</h3>
+      <p>Regular 400 and Medium 500 for paragraphs and UI. More readable than Montserrat at small sizes. It's the font in ByteForge's own website mock-up.</p>
+    </div>
+    <div class="card">
+      <p class="label">MONO · DEV TOUCHES <span class="tag ok">final</span> <span class="tag new">new</span></p>
+      <div class="specimen" style="font-family: var(--font-mono)">Aa</div>
+      <h3 style="font-family: var(--font-mono); font-weight: 500">JetBrains Mono</h3>
+      <p>Labels, tags, dates, numbers in case studies. Never for paragraphs.</p>
+    </div>
+  </div>
+  <div class="scale" style="margin-top: 16px; font-size: 12px">
+    <div><span class="label">H1 · 48 / 1.1</span><span style="font: 700 22px/1.1 var(--font-display)">Fractional CMO for DevTools and AI</span></div>
+    <div><span class="label">H2 · 32 / 1.15</span><span style="font: 700 17px/1.15 var(--font-display)">How we work</span></div>
+    <div><span class="label">BODY · 17 / 1.6</span><span>Clear, factual paragraphs in British English.</span></div>
+    <div><span class="label">LABEL · 12 mono</span><span class="code-label">// case study · 2025-03</span></div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>09</span></div>
+</section>
+
+<!-- 10 Dev touches & pattern -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 08 · dev touches &amp; pattern</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <div class="grid g2" style="grid-template-columns: 1fr 1fr; gap: 36px; flex: 1">
+    <div>
+      <h2>Dev touches <span class="tag new">new</span></h2>
+      <p class="lede">A light developer accent, not a terminal. Use one or two per section, never all at once.</p>
+      <div class="card" style="margin-bottom: 10px"><span class="code-label">// services</span><p style="margin: 6px 0 0">Section labels in mono, prefixed with <span class="mono">//</span></p></div>
+      <div class="card" style="margin-bottom: 10px"><span class="tag new">devtools</span> <span class="tag new">plg</span> <span class="tag new">ai</span><p style="margin: 6px 0 0">Tags for case studies, posts and Library templates</p></div>
+      <div class="card">
+        <div class="changelog-row" style="border: 0; padding: 0"><span class="mono">2026-10-29</span><span class="tag new">v0.1</span><span>Changelog-style dates on posts and updates</span></div>
+      </div>
+      <p style="margin-top: 12px">On <span class="mono">/lifecycle</span>, keep the tags but drop the code labels.</p>
+    </div>
+    <div style="display: flex; flex-direction: column">
+      <h2>Pattern</h2>
+      <p class="lede">The mark tiled in Lavender. Carried over from ByteForge and lightened for a white site.</p>
+      <div class="pattern" style="flex: 1; border-radius: 8px; border: 1px solid var(--line); min-height: 220px"></div>
+      <p class="label" style="margin-top: 8px">USE: SECTION BACKGROUNDS, LINKEDIN BANNER, SLIDE COVERS · NEVER BEHIND BODY TEXT</p>
+    </div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>10</span></div>
+</section>
+
+<!-- 11 Imagery -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 09 · imagery</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <h2>Imagery <span class="tag new">new</span></h2>
+  <p class="lede">Proof over mood. Show real work and a real person, not stock.</p>
+  <div class="grid g3">
+    <div class="card">
+      <div style="display: flex; gap: 14px; align-items: center; margin-bottom: 12px">
+        <div class="ph" style="width: 64px; height: 64px; border-radius: 50%">photo</div>
+        <div class="ph" style="width: 96px; height: 64px; border-radius: 6px">≤ 1/4 width</div>
+      </div>
+      <h3>Founder photo: small</h3>
+      <p>One recent, natural, well-lit photo of Elena. Use it as an avatar or a small portrait, never half the screen.</p>
+    </div>
+    <div class="card">
+      <div class="ph" style="height: 64px; border-radius: 6px; margin-bottom: 12px">real dashboard / flow / launch asset</div>
+      <h3>Real work as visuals</h3>
+      <p>Annotated screenshots, charts and launch assets from real projects, anonymised where needed. On <span class="mono">/lifecycle</span>: real Klaviyo flows and Shopify screens.</p>
+    </div>
+    <div class="card">
+      <div class="ph" style="height: 64px; border-radius: 6px; margin-bottom: 12px; text-decoration: line-through">stock · AI faces · neon</div>
+      <h3>Avoid</h3>
+      <ul>
+        <li>Stock photos and handshake imagery</li>
+        <li>AI-generated people</li>
+        <li>Dark neon "AI" visuals and glowing brains</li>
+        <li>Large hero photos with text on top</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>11</span></div>
+</section>
+
+<!-- 12 Applications -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 10 · applications</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <h2>Applications</h2>
+  <p class="lede">Where the brand shows up first. Print is out of scope for now.</p>
+  <div class="grid g2" style="gap: 18px">
+    <div>
+      <p class="label" style="margin-bottom: 6px">WEBSITE · NAV</p>
+      <div class="mock"><div class="nav"><div class="lockup" style="--fs: 15px"><img src="logo/mark.svg" alt="">Gotomarketing</div><nav><span>Services</span><span>Work</span><span>Writing</span><span>About</span><span class="btn">Book a call</span></nav></div></div>
+      <p class="label" style="margin: 14px 0 6px">LINKEDIN · BANNER (1584 × 396)</p>
+      <div class="mock banner" style="background: url(logo/pattern-tile.svg) repeat; background-size: 48px"><div style="background: var(--white); padding: 8px 12px; border-radius: 6px; font: 700 14px/1.2 var(--font-display)">Fractional CMO for B2B SaaS, DevTools &amp; AI<div class="code-label" style="margin-top: 4px; font-size: 9px">gotomarketing.co.uk</div></div></div>
+    </div>
+    <div>
+      <p class="label" style="margin-bottom: 6px">EMAIL SIGNATURE · TEXT ONLY, NO IMAGES</p>
+      <div class="mock" style="padding: 14px 16px; font-size: 12px; line-height: 1.5">
+        <b>Elena [surname]</b><br>Fractional CMO · Gotomarketing<br>
+        <a href="#">gotomarketing.co.uk</a> · <a href="#">Book a call</a>
+      </div>
+      <p class="label" style="margin: 14px 0 6px">CALENDLY &amp; FAVICON</p>
+      <div class="mock" style="padding: 14px 16px; display: flex; gap: 18px; align-items: center">
+        <div class="ph" style="width: 48px; height: 48px; border-radius: 50%">photo</div>
+        <div style="font-size: 12px">Calendly: Elena's photo as avatar; brand colour <span class="mono">#7C419D</span>. Event types: "Intro call" and "Lifecycle audit: BWB".</div>
+        <img src="logo/mark.svg" alt="" style="width: 24px">
+      </div>
+      <p class="label" style="margin-top: 6px">FAVICON = MARK ALONE</p>
+    </div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>12</span></div>
+</section>
+
+<!-- 13 Voice & essence + changelog -->
+<section class="page">
+  <div class="bar"><span><b>//</b> 11–12 · voice, essence &amp; changelog</span><span>Gotomarketing Brand Guide · v0.2</span></div>
+  <div class="grid g2" style="gap: 36px">
+    <div>
+      <h2>Voice &amp; essence <span class="tag prov">pending</span></h2>
+      <p class="lede">This comes out of the positioning work in Notion (Positioning → Messaging House → Tone of Voice) and lands in v1.0.</p>
+      <div class="card soft">
+        <h3>Guardrails that already apply</h3>
+        <ul>
+          <li>British English</li>
+          <li>Evidence over adjectives: every claim has a proof point</li>
+          <li>No "strategic leader" language without a result behind it</li>
+          <li>Plain language on <span class="mono">/lifecycle</span>: say "email flows", not "lifecycle orchestration"</li>
+        </ul>
+      </div>
+      <h3 style="margin-top: 18px">Dropped from the ByteForge brandbook</h3>
+      <p>Print materials · Cyrillic type samples · dark-first layouts · the ByteForge name · the lime accent from the web mock-ups</p>
+    </div>
+    <div>
+      <h2>Changelog</h2>
+      <div class="changelog-row"><span class="mono">2026-11-11</span><span class="tag prov">v1.0</span><span>Planned: final wordmark, confirmed tokens, voice &amp; essence.</span></div>
+      <div class="changelog-row"><span class="mono">2026-10-29</span><span class="tag new">v0.2</span><span>Fonts confirmed: Inter for body, JetBrains Mono for dev touches.</span></div>
+      <div class="changelog-row"><span class="mono">2026-10-29</span><span class="tag new">v0.1</span><span>First Gotomarketing guide: name, logo, colour, type, dev touches, imagery, applications.</span></div>
+      <div class="changelog-row"><span class="mono">2025-01-07</span><span class="tag" style="background: var(--line)">bf</span><span>ByteForge brandbook (Russian, 11 pages). Source of the mark, Ink, Purple, Montserrat and the pattern.</span></div>
+    </div>
+  </div>
+  <div class="foot"><span>gotomarketing.co.uk</span><span>13</span></div>
+</section>
+
+</body>
+</html>
