@@ -1,0 +1,85 @@
+---
+// Shared page shell: <head>, header with the logo and footer with the legal line.
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a href="/" class="lockup" aria-label="Gotomarketing home">
+          <img src="/favicon.svg" alt="" width="30" height="30" />
+          <span>Gotomarketing</span>
+        </a>
+        <a href="/book" class="btn btn-small">Book a call</a>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer">
+        <span>© {new Date().getFullYear()} Gotomarketing</span>
+        <span class="mono">gotomarketing.co.uk</span>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<style>
+  .site-header { border-bottom: 1px solid var(--line); }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+  }
+  .lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font: 700 20px/1 var(--font-display);
+    color: var(--ink);
+    text-decoration: none;
+    letter-spacing: -0.015em;
+  }
+  .btn-small { font-size: 15px; padding: 9px 16px; }
+
+  main { min-height: calc(100vh - 72px - 81px); }
+
+  .site-footer { border-top: 1px solid var(--line); }
+  .footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    justify-content: space-between;
+    padding-top: 28px;
+    padding-bottom: 28px;
+    font-size: 14px;
+    color: var(--slate);
+  }
+  .mono { font-family: var(--font-mono); font-size: 13px; }
+</style>

@@ -1,0 +1,8 @@
+# Netlify build settings. Netlify reads this file on every deploy.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Same Node major version as Elena's Mac, so local and live builds match.
+  NODE_VERSION = "26"

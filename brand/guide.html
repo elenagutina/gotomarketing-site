@@ -11,27 +11,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<!-- Design tokens: shared with the website, so the guide and the site can't drift. -->
+<link rel="stylesheet" href="../src/styles/tokens.css">
 <style>
-  /* Design tokens: these names become the website's CSS variables. */
-  :root {
-    --ink: #00112C;
-    --purple-700: #7C419D;
-    --violet-500: #8A55E0;
-    --lavender-300: #C4A8E6;
-    --lavender-200: #DCCBF0;
-    --lavender-100: #EFE7F8;
-    --lavender-50: #F7F3FC;
-    --slate: #5B6170;
-    --line: #E4E4EC;
-    --paper: #FAFAFC;
-    --white: #FFFFFF;
-    --gradient-mark: linear-gradient(225deg, #7C419D 0%, #8A55E0 100%);
-
-    --font-display: "Montserrat", system-ui, sans-serif;
-    --font-body: "Inter", system-ui, sans-serif;
-    --font-mono: "JetBrains Mono", ui-monospace, monospace;
-  }
-
   @page { size: A4 landscape; margin: 0; }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
