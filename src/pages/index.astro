@@ -1,0 +1,54 @@
+---
+// Home v0: placeholder copy until the Copy Deck in Notion has approved rows.
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Gotomarketing · Fractional CMO for B2B SaaS, DevTools & AI"
+  description="Elena helps B2B SaaS, DevTools and AI companies with positioning, product marketing and go-to-market as a fractional CMO."
+>
+  <section class="hero">
+    <div class="pattern" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <p class="label">// fractional cmo · v0</p>
+      <h1>Fractional CMO for B2B SaaS, DevTools &amp; AI</h1>
+      <p class="lede">
+        Positioning, product marketing and go-to-market for teams that build for
+        developers.
+      </p>
+      <a href="/book" class="btn">Book an intro call</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .hero {
+    position: relative;
+    overflow: hidden;
+    padding: 96px 0 112px;
+  }
+  .pattern {
+    position: absolute;
+    inset: 0 0 0 58%;
+    background: url('/pattern-tile.svg') repeat;
+    background-size: 72px;
+    mask-image: linear-gradient(to right, transparent, #000 40%);
+  }
+  .hero-inner { position: relative; }
+  h1 {
+    font-size: clamp(36px, 6vw, 60px);
+    max-width: 14ch;
+    margin: 16px 0 20px;
+  }
+  .lede {
+    font-size: 20px;
+    color: var(--slate);
+    max-width: 34rem;
+    margin: 0 0 32px;
+  }
+  @media (max-width: 720px) {
+    .hero { padding: 56px 0 72px; }
+    .pattern { inset: auto 0 0 0; height: 120px; mask-image: linear-gradient(to top, #000, transparent); }
+    .lede { font-size: 18px; }
+  }
+</style>

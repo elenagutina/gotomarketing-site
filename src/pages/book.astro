@@ -1,0 +1,37 @@
+---
+// Book a call: Calendly inline embed.
+// TODO when the "Intro call" event type exists: point CALENDLY_URL at it.
+import Base from '../layouts/Base.astro';
+
+const CALENDLY_URL = 'https://calendly.com/gotomarketing?hide_gdpr_banner=1';
+---
+
+<Base
+  title="Book a call · Gotomarketing"
+  description="Book an intro call with Elena at Gotomarketing."
+>
+  <section class="container book">
+    <p class="label">// book a call</p>
+    <h1>Book an intro call</h1>
+    <p class="lede">30 minutes to talk through where you are and whether I can help.</p>
+    <div class="calendly-inline-widget" data-url={CALENDLY_URL}></div>
+    <p class="fallback">
+      Calendar not loading? <a href={CALENDLY_URL}>Open it on Calendly</a>.
+    </p>
+  </section>
+  <script is:inline src="https://assets.calendly.com/assets/external/widget.js" async></script>
+</Base>
+
+<style>
+  .book { padding-top: 64px; padding-bottom: 64px; }
+  h1 { font-size: clamp(32px, 5vw, 44px); margin: 12px 0 12px; }
+  .lede { color: var(--slate); margin: 0 0 24px; }
+  .calendly-inline-widget {
+    min-width: 320px;
+    height: 720px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .fallback { font-size: 14px; color: var(--slate); margin-top: 12px; }
+</style>

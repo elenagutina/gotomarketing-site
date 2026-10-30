@@ -1,0 +1,23 @@
+/*
+  Gotomarketing design tokens: the single source for brand colours and fonts.
+  Used by the website and by the brand guide (brand/guide.html), so the two
+  can't drift apart. Change a value here and both update.
+*/
+:root {
+  --ink: #00112C;
+  --purple-700: #7C419D;
+  --violet-500: #8A55E0;
+  --lavender-300: #C4A8E6;
+  --lavender-200: #DCCBF0;
+  --lavender-100: #EFE7F8;
+  --lavender-50: #F7F3FC;
+  --slate: #5B6170;
+  --line: #E4E4EC;
+  --paper: #FAFAFC;
+  --white: #FFFFFF;
+  --gradient-mark: linear-gradient(225deg, #7C419D 0%, #8A55E0 100%);
+
+  --font-display: "Montserrat", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
