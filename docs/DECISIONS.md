@@ -78,3 +78,15 @@ touches (labels, tags, dates), all from Google Fonts.
 **Why:** Montserrat keeps the brand link to the mark. Inter reads better at small
 sizes and matches the original ByteForge website mock-up. A monospace font
 carries the developer feel without turning the site into a terminal.
+
+## 2026-12-06 — Re-baseline: v1 = Home + /book, live on the real domain by ~2026-12-19
+
+Release 1 (BWB, due 2026-11-18) did not ship. v1 is now scoped down to one strong
+homepage (hero, who I help, 3 services, proof, short about, CTA) plus `/book`,
+live on gotomarketing.co.uk. Two 1-week sprints: Sprint A (7–13 Dec) unblocks:
+positioning for the core ICP only, Home copy, Netlify preview deploys. Sprint B
+(14–20 Dec) ships: build, QA, DNS cutover. `/services`, `/work`, `/writing`, full
+`/about` and `/lifecycle` move to the post-v1 backlog.
+**Why:** the bottleneck was copy, not code. A live one-pager that wins calls
+beats a full sitemap that isn't live. Positioning for the core segment first;
+other segments follow once v1 is in prod.
