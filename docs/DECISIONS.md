@@ -90,3 +90,13 @@ positioning for the core ICP only, Home copy, Netlify preview deploys. Sprint B
 **Why:** the bottleneck was copy, not code. A live one-pager that wins calls
 beats a full sitemap that isn't live. Positioning for the core segment first;
 other segments follow once v1 is in prod.
+
+## 2026-12-06 — AI founders join the core segment
+
+The core audience is now technical B2B founders building AI, DevTools or SaaS
+products, instead of B2B SaaS / DevTools with AI "anticipated". The positioning
+sprint runs one track for this widened segment; Step 5 (best-fit customers)
+decides whether AI is the segment, part of it, or a separate one.
+**Why:** three of the four recent engagements are AI products, so this
+describes the audience already being served. One track keeps the v1 date;
+two parallel tracks would double the sprint.
