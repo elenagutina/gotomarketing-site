@@ -1,9 +1,14 @@
 ---
 // Book a call: Calendly inline embed.
-// TODO when the "Intro call" event type exists: point CALENDLY_URL at it.
+// Points at one event type (not the profile page) so visitors land straight on
+// the slot picker. TODO: swap CALENDLY_EVENT for the "Intro call" event type
+// once it exists in Calendly.
 import Base from '../layouts/Base.astro';
 
-const CALENDLY_URL = 'https://calendly.com/gotomarketing?hide_gdpr_banner=1';
+const CALENDLY_EVENT = 'https://calendly.com/gotomarketing/techstars';
+// hide_event_type_details: the page already says what the call is.
+// hide_gdpr_banner: no cookie banner inside the widget.
+const CALENDLY_URL = `${CALENDLY_EVENT}?hide_event_type_details=1&hide_gdpr_banner=1`;
 ---
 
 <Base
