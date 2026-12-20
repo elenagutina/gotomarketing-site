@@ -90,3 +90,29 @@ positioning for the core ICP only, Home copy, Netlify preview deploys. Sprint B
 **Why:** the bottleneck was copy, not code. A live one-pager that wins calls
 beats a full sitemap that isn't live. Positioning for the core segment first;
 other segments follow once v1 is in prod.
+
+## 2026-12-06 — AI founders join the core segment
+
+The core audience is now technical B2B founders building AI, DevTools or SaaS
+products, instead of B2B SaaS / DevTools with AI "anticipated". The positioning
+sprint runs one track for this widened segment; Step 5 (best-fit customers)
+decides whether AI is the segment, part of it, or a separate one.
+**Why:** three of the four recent engagements are AI products, so this
+describes the audience already being served. One track keeps the v1 date;
+two parallel tracks would double the sprint.
+
+## 2026-12-20 — Second re-baseline: v1 live by 2027-01-08 (Sprint C)
+
+v1 (Home + `/book`) missed 19 Dec: only Netlify previews (#2) shipped. Positioning
+stalled after 7 Dec, so Home copy never started and all of Sprint B was blocked.
+Scope stays the same. Sprint C runs 21 Dec–8 Jan (28 Dec–1 Jan off). Positioning
+closes Tue 22 Dec. Home copy is drafted Wed 23 Dec and approved Thu 24 Dec. While
+it is in review, Claude builds the layout on a preview from the draft. On 4–7 Jan:
+the final Home build, QA, a DNS snapshot plus approval, then the cutover. The site
+also gets its own Calendly "Intro call" event (#11), replacing the Techstars one.
+Work HQ tasks for the Build stream now link to GitHub issues, and GitHub stays the
+source of truth for delivery.
+**Why:** a harder push, chosen by Elena. Copy approval is the single gate, and
+parallel build work removes the wait after it. Build goes to ~39% of the week for
+one week (share 30%, within +10), leaving room for the 31 Jan Work HQ goal: AI
+workflow showcase, 2 case studies, repo shareable, ByteForge retired.
