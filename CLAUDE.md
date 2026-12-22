@@ -3,8 +3,8 @@
 ## Project
 
 Personal website for Elena on gotomarketing.co.uk. Primary job: position Elena as a
-Fractional CMO / Product Marketing leader for technical B2B founders (AI, DevTools,
-SaaS); the exact category comes out of the positioning sprint. Secondary jobs: portfolio, blog, and later a templates Library and a
+fractional GTM and product marketing lead for technical founders (B2B: AI, DevTools,
+SaaS). Secondary jobs: portfolio, blog, and later a templates Library and a
 Speaking section.
 
 Read `docs/DECISIONS.md` before making product, design or architecture decisions.

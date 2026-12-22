@@ -116,3 +116,25 @@ source of truth for delivery.
 parallel build work removes the wait after it. Build goes to ~39% of the week for
 one week (share 30%, within +10), leaving room for the 31 Jan Work HQ goal: AI
 workflow showcase, 2 case studies, repo shareable, ByteForge retired.
+
+## 2026-12-22 — Category: Fractional GTM and product marketing lead for technical founders
+
+This replaces "Fractional CMO" as the site's category. AI stays a sector within the
+core segment (with DevTools and SaaS), at least for now, so Home tells one story.
+"AI-first" describes how Elena works, not who she serves. Step 7 of the positioning
+sprint (the "why now" trend) is skipped for v1: no evidence yet.
+**Why:** "AI-first tech products" would leave out the strongest proof (Qameta,
+flakiness.io). "Fractional CMO" suggests running an existing team, which is the
+weaker fit. "Product marketing" also matches Elena's full-time search, and the
+category still holds without "fractional".
+
+## 2026-12-22 — Launch pulled forward to 23 Dec, then small numbered releases
+
+The Home copy was approved two days early and the page is built, so v1.0 moves
+from 8 January to Wednesday 23 December. The website-only Calendly event (#11)
+moves to v1.1; until then `/book` uses the existing event with its details hidden.
+Releases follow semantic versioning: v1.0.0 is the launch, v1.0.1 would be a fix,
+v1.1.0 (15 Jan) adds the AI workflow showcase, v1.2.0 (29 Jan) adds case studies.
+Each release gets a git tag and GitHub release notes.
+**Why:** the domain only shows a parking page, so there is nothing to lose by going
+early. Small releases keep the site moving without another big-bang deadline.
