@@ -127,3 +127,14 @@ sprint (the "why now" trend) is skipped for v1: no evidence yet.
 flakiness.io). "Fractional CMO" suggests running an existing team, which is the
 weaker fit. "Product marketing" also matches Elena's full-time search, and the
 category still holds without "fractional".
+
+## 2026-12-22 — Launch pulled forward to 23 Dec, then small numbered releases
+
+The Home copy was approved two days early and the page is built, so v1.0 moves
+from 8 January to Wednesday 23 December. The website-only Calendly event (#11)
+moves to v1.1; until then `/book` uses the existing event with its details hidden.
+Releases follow semantic versioning: v1.0.0 is the launch, v1.0.1 would be a fix,
+v1.1.0 (15 Jan) adds the AI workflow showcase, v1.2.0 (29 Jan) adds case studies.
+Each release gets a git tag and GitHub release notes.
+**Why:** the domain only shows a parking page, so there is nothing to lose by going
+early. Small releases keep the site moving without another big-bang deadline.
