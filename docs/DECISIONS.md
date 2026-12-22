@@ -116,3 +116,14 @@ source of truth for delivery.
 parallel build work removes the wait after it. Build goes to ~39% of the week for
 one week (share 30%, within +10), leaving room for the 31 Jan Work HQ goal: AI
 workflow showcase, 2 case studies, repo shareable, ByteForge retired.
+
+## 2026-12-22 — Category: Fractional GTM and product marketing lead for technical founders
+
+This replaces "Fractional CMO" as the site's category. AI stays a sector within the
+core segment (with DevTools and SaaS), at least for now, so Home tells one story.
+"AI-first" describes how Elena works, not who she serves. Step 7 of the positioning
+sprint (the "why now" trend) is skipped for v1: no evidence yet.
+**Why:** "AI-first tech products" would leave out the strongest proof (Qameta,
+flakiness.io). "Fractional CMO" suggests running an existing team, which is the
+weaker fit. "Product marketing" also matches Elena's full-time search, and the
+category still holds without "fractional".
