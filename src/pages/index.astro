@@ -3,6 +3,7 @@
 // Synced with the Approved rows on 22 Dec 2026. Change the copy there first, then here.
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import Calendar from '../components/Calendar.astro';
 import elena from '../assets/elena.jpg';
 
 const situations = [
@@ -70,7 +71,7 @@ const activeAgents = 5;
         I'm Elena, a go-to-market and product marketing lead for technical founders. I
         work out which market to win first, then build GTM to win it with you.
       </p>
-      <a href="/book" class="btn">Book an intro call</a>
+      <a href="#book" class="btn">Book an intro call</a>
     </div>
   </section>
 
@@ -154,7 +155,7 @@ const activeAgents = 5;
     </div>
   </section>
 
-  <section class="band cta" aria-labelledby="cta">
+  <section class="band cta" id="book" aria-labelledby="cta">
     <div class="container">
       <h2 id="cta">Tell me where you're stuck</h2>
       <p class="intro">
@@ -162,7 +163,7 @@ const activeAgents = 5;
         you what I'd do first.<br />
         If I'm not the right person, I'll say so.
       </p>
-      <a href="/book" class="btn">Book an intro call</a>
+      <Calendar />
     </div>
   </section>
 </Base>

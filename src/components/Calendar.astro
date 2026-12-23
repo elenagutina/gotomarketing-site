@@ -1,0 +1,51 @@
+---
+// Calendly calendar, used at the end of Home and on /book.
+// It loads only when the visitor scrolls near it, so it doesn't slow the page down.
+// One event type for everyone (Free plan): keep this URL, past invitations use it.
+const CALENDLY_EVENT = 'https://calendly.com/gotomarketing/techstars';
+// hide_event_type_details: the page already says what the call is.
+// hide_gdpr_banner: no cookie banner inside the widget.
+const CALENDLY_URL = `${CALENDLY_EVENT}?hide_event_type_details=1&hide_gdpr_banner=1`;
+---
+
+<div class="calendar" data-calendly={CALENDLY_URL}></div>
+<p class="fallback">
+  Calendar not loading? <a href={CALENDLY_URL}>Open it on Calendly</a>.
+</p>
+
+<script>
+  const WIDGET = 'https://assets.calendly.com/assets/external/widget.js';
+
+  function load(el: HTMLElement) {
+    const script = document.createElement('script');
+    script.src = WIDGET;
+    script.onload = () =>
+      (window as any).Calendly.initInlineWidget({ url: el.dataset.calendly, parentElement: el });
+    document.head.append(script);
+  }
+
+  const el = document.querySelector<HTMLElement>('[data-calendly]');
+  if (el) {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry.isIntersecting) return;
+        observer.disconnect();
+        load(el);
+      },
+      { rootMargin: '800px 0px' },
+    );
+    observer.observe(el);
+  }
+</script>
+
+<style>
+  .calendar {
+    height: 720px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  .calendar :global(iframe) { display: block; width: 100%; height: 100%; border: 0; }
+  .fallback { font-size: 14px; color: var(--slate); margin: 12px 0 0; }
+</style>

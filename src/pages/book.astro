@@ -1,14 +1,7 @@
 ---
-// Book a call: Calendly inline embed.
-// Points at one event type (not the profile page) so visitors land straight on
-// the slot picker. TODO: swap CALENDLY_EVENT for the "Intro call" event type
-// once it exists in Calendly.
+// Book a call: the Calendly calendar on its own page, for links in emails and messages.
 import Base from '../layouts/Base.astro';
-
-const CALENDLY_EVENT = 'https://calendly.com/gotomarketing/techstars';
-// hide_event_type_details: the page already says what the call is.
-// hide_gdpr_banner: no cookie banner inside the widget.
-const CALENDLY_URL = `${CALENDLY_EVENT}?hide_event_type_details=1&hide_gdpr_banner=1`;
+import Calendar from '../components/Calendar.astro';
 ---
 
 <Base
@@ -19,23 +12,12 @@ const CALENDLY_URL = `${CALENDLY_EVENT}?hide_event_type_details=1&hide_gdpr_bann
     <p class="label">// book a call</p>
     <h1>Book an intro call</h1>
     <p class="lede">30 minutes to talk through where you are and whether I can help.</p>
-    <div class="calendly-inline-widget" data-url={CALENDLY_URL}></div>
-    <p class="fallback">
-      Calendar not loading? <a href={CALENDLY_URL}>Open it on Calendly</a>.
-    </p>
+    <Calendar />
   </section>
-  <script is:inline src="https://assets.calendly.com/assets/external/widget.js" async></script>
 </Base>
 
 <style>
   .book { padding-top: 64px; padding-bottom: 64px; }
   h1 { font-size: clamp(32px, 5vw, 44px); margin: 12px 0 12px; }
   .lede { color: var(--slate); margin: 0 0 24px; }
-  .calendly-inline-widget {
-    height: 720px;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    overflow: hidden;
-  }
-  .fallback { font-size: 14px; color: var(--slate); margin-top: 12px; }
 </style>

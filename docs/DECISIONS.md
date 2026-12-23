@@ -138,3 +138,22 @@ v1.1.0 (15 Jan) adds the AI workflow showcase, v1.2.0 (29 Jan) adds case studies
 Each release gets a git tag and GitHub release notes.
 **Why:** the domain only shows a parking page, so there is nothing to lose by going
 early. Small releases keep the site moving without another big-bang deadline.
+
+## 2026-12-23 — Calendar on Home, and one Calendly event for everyone
+
+The Calendly calendar now sits at the end of Home, and the buttons on Home scroll to
+it. `/book` stays as a direct link for emails and messages. Both use one component,
+which loads Calendly only when the visitor gets near it. There is no website-only
+event: the existing one is renamed and keeps its URL.
+**Why:** seeing free slots on the page removes a step before booking. One event keeps
+Calendly on the Free plan and the links already sent to Techstars founders working.
+
+## 2026-12-23 — Release plan to 29 January
+
+v1.0.1 is the booking page, v1.0.2 (8 Jan) SEO basics and the public repo, v1.1
+(15 Jan) the AI showcase and Hero cards, v1.2 (29 Jan) two case studies. Company names
+on Home stay unlinked until v1.2, when they link to our own case studies. This repo
+holds code, brand and decisions. DNS backups, original photos and contracts go in a
+private Drive folder, and logins in a password manager.
+**Why:** small releases keep the site moving, links to other sites send visitors away,
+and the repo is about to become public.
