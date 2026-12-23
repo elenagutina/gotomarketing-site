@@ -17,7 +17,8 @@
   --white: #FFFFFF;
   --gradient-mark: linear-gradient(225deg, #7C419D 0%, #8A55E0 100%);
 
-  --font-display: "Montserrat", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  /* The site sets --font-montserrat etc. (astro.config.mjs); the brand guide uses the names after the comma. */
+  --font-display: var(--font-montserrat, "Montserrat", system-ui, sans-serif);
+  --font-body: var(--font-inter, "Inter", system-ui, sans-serif);
+  --font-mono: var(--font-jetbrains, "JetBrains Mono", ui-monospace, monospace);
 }
