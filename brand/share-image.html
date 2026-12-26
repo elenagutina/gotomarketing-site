@@ -1,0 +1,57 @@
+<!doctype html>
+<!-- Source of public/share-1200x627.png, the picture shown when someone shares a link.
+     To export, run from the repo root:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+       --allow-file-access-from-files --virtual-time-budget=8000 --window-size=1200,627 \
+       --screenshot=public/share-1200x627.png "file://$PWD/brand/share-image.html" -->
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=block" rel="stylesheet" />
+    <style>
+      body {
+        position: relative;
+        width: 1200px;
+        height: 627px;
+        margin: 0;
+        overflow: hidden;
+        background: #fff;
+        color: #00112c;
+        font-family: Montserrat, sans-serif;
+        font-weight: 700;
+      }
+      .pattern {
+        position: absolute;
+        inset: 0;
+        background: url(logo/pattern-tile.svg) right top / 112px;
+        mask-image: linear-gradient(to right, transparent 72%, #000 100%);
+      }
+      .lockup {
+        position: absolute;
+        left: 64px;
+        top: 52px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        font-size: 48px;
+        letter-spacing: -0.015em;
+      }
+      .lockup img { width: 84px; height: 84px; }
+      h1 {
+        position: absolute;
+        left: 58px;
+        bottom: 48px;
+        margin: 0;
+        font-size: 126px;
+        line-height: 1.04;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="pattern"></div>
+    <div class="lockup"><img src="logo/mark.svg" alt="" />Gotomarketing</div>
+    <h1>You've built<br />the product.<br />What's next?</h1>
+  </body>
+</html>
