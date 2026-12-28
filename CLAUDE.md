@@ -15,8 +15,8 @@ Read `docs/DECISIONS.md` before making product, design or architecture decisions
    core on 2026-12-06; see `docs/DECISIONS.md`.
 2. Startup leadership teams and the people who hire for them: VC talent partners,
    HR / People directors (core — they buy and refer fractional execs).
-3. Female B2C founders in the BWB community — Shopify + Klaviyo + Claude lifecycle
-   offer, served by its own landing page (`/lifecycle`). Must not feel deep-tech.
+3. B2C founders on Shopify and Klaviyo (post-v1): a lifecycle marketing offer with its
+   own landing page (`/lifecycle`), in plain, non-technical language.
 
 ## Two objectives
 
@@ -58,11 +58,12 @@ Communication style: dev-first company culture, pointed at a GTM lead. That mean
 - Brand: `brand/guide.html` is the source of truth (design tokens live in its
   `:root`); `brand/logo/` holds the mark files; PDFs in `brand/exports/` are
   snapshots. Export with headless Chrome; check the page count and every page.
-- Discovery work lives in the Notion hub "BUILD: gotomarketing.co.uk"
-  (https://app.notion.com/p/408983089a9981a781b9c20f257a1e22): brief, teardowns,
+- Discovery work lives in the private Notion hub "BUILD: gotomarketing.co.uk" (the link
+  is in `CLAUDE.local.md`, which is not in the repo): brief, teardowns,
   positioning, personas, messaging house, tone of voice, Copy Deck, Ideas &
   Opportunities (discovery backlog), Sprint Log.
-- Repo: https://github.com/elenagutina/gotomarketing-site (private). Committed
+- Repo: https://github.com/elenagutina/gotomarketing-site (public from January 2027:
+  keep client names, numbers and personal plans out of commits, issues and PRs). Committed
   work lives in its GitHub Issues; `gh` CLI is signed in as elenagutina.
 - Wireframes: Figma (low-fi only).
 
