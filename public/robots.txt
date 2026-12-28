@@ -1,0 +1,6 @@
+# Everyone is welcome, including search engines and AI search
+# (Googlebot, Bingbot, OAI-SearchBot, PerplexityBot).
+User-agent: *
+Allow: /
+
+Sitemap: https://www.gotomarketing.co.uk/sitemap-index.xml

@@ -9,9 +9,11 @@ interface Props {
   // Wording for link previews, when it differs from the page's own title and description.
   shareTitle?: string;
   shareDescription?: string;
+  // Facts for search engines (schema.org), not visible on the page.
+  structuredData?: object;
 }
 
-const { title, description, shareTitle = title, shareDescription = description } = Astro.props;
+const { title, description, shareTitle = title, shareDescription = description, structuredData } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site);
 // On Home the calendar is at the end of the page, so the header button scrolls to it.
 const bookLink = Astro.url.pathname === '/' ? '#book' : '/book';
@@ -27,6 +29,8 @@ const shareImage = new URL('/share-1200x627.png', Astro.site);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <!-- The .ico is for browsers that can't show an SVG icon, such as older Safari. -->
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={url} />
 
@@ -42,6 +46,15 @@ const shareImage = new URL('/share-1200x627.png', Astro.site);
     <meta property="og:image:height" content="627" />
     <meta property="og:image:alt" content="Gotomarketing: You've built the product. What's next?" />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    {structuredData && (
+      <script
+        is:inline
+        type="application/ld+json"
+        set:html={JSON.stringify(structuredData).replace(/</g, '\\u003c')}
+      />
+    )}
 
     <Font cssVariable="--font-inter" preload />
     <Font cssVariable="--font-montserrat" preload />

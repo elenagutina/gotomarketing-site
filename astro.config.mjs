@@ -1,8 +1,11 @@
 // Astro config: https://docs.astro.build/en/reference/configuration-reference/
 import { defineConfig, fontProviders } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://www.gotomarketing.co.uk',
+  // Lists every page for search engines at /sitemap-index.xml. New pages are added on build.
+  integrations: [sitemap()],
   // Fonts are downloaded at build time and served from our own domain, so pages
   // load faster and visitors' browsers never contact Google.
   fonts: [

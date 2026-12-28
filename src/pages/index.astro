@@ -1,7 +1,7 @@
 ---
 // Home v1. Copy comes from the Copy Deck in Notion (page: Home).
 // Synced with the Approved rows on 22 Dec 2026. Change the copy there first, then here.
-import { Image } from 'astro:assets';
+import { Image, getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Calendar from '../components/Calendar.astro';
 import elena from '../assets/elena.jpg';
@@ -56,6 +56,50 @@ const teams = [
 // Shown in the About badge. Change it by hand when the team grows, and check the
 // "five AI agents" sentence next to it too.
 const activeAgents = 5;
+
+// Tells search engines who Elena is and what Gotomarketing offers. Only facts that are
+// also on the page: keep the two in step.
+const site = Astro.site!;
+const photo = await getImage({ src: elena, width: 600, height: 600, format: 'jpg' });
+const orgId = new URL('/#organization', site).href;
+const personId = new URL('/#elena', site).href;
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': new URL('/#website', site).href,
+      name: 'Gotomarketing',
+      url: site.href,
+      inLanguage: 'en-GB',
+      publisher: { '@id': orgId },
+    },
+    {
+      '@type': 'Organization',
+      '@id': orgId,
+      name: 'Gotomarketing',
+      url: site.href,
+      logo: new URL('/favicon.svg', site).href,
+      description:
+        'Fractional go-to-market and product marketing for technical founders building AI, DevTools and SaaS products.',
+      founder: { '@id': personId },
+      makesOffer: services.map((s) => ({
+        '@type': 'Offer',
+        itemOffered: { '@type': 'Service', name: s.title, description: s.text },
+      })),
+    },
+    {
+      '@type': 'Person',
+      '@id': personId,
+      name: 'Elena Korotkova',
+      jobTitle: 'Fractional GTM and product marketing lead',
+      image: new URL(photo.src, site).href,
+      url: site.href,
+      worksFor: { '@id': orgId },
+      sameAs: ['https://www.linkedin.com/in/elenakorotkova'],
+    },
+  ],
+};
 ---
 
 <Base
@@ -63,6 +107,7 @@ const activeAgents = 5;
   description="Fractional go-to-market and product marketing for technical founders building AI, DevTools and SaaS products, from pre-seed to Series A."
   shareTitle="Gotomarketing | Product marketing and go-to-market for startups"
   shareDescription="Positioning, go-to-market and launches for AI, DevTools and B2B SaaS startups."
+  structuredData={structuredData}
 >
   <section class="hero">
     <div class="pattern" aria-hidden="true"></div>
@@ -70,8 +115,8 @@ const activeAgents = 5;
       <p class="label">// fractional gtm + product marketing</p>
       <h1><span>You've built the product.</span> <span>What's next?</span></h1>
       <p class="lede">
-        I'm Elena, a go-to-market and product marketing lead for technical founders. I
-        work out which market to win first, then build GTM to win it with you.
+        I'm Elena Korotkova, a go-to-market and product marketing lead for technical
+        founders. I work out which market to win first, then build GTM to win it with you.
       </p>
       <a href="#book" class="btn">Book an intro call</a>
     </div>
@@ -133,7 +178,7 @@ const activeAgents = 5;
 
   <section class="band" aria-labelledby="about">
     <div class="container about">
-      <Image class="photo" src={elena} alt="Elena" width={200} height={200} densities={[1, 2, 3]} />
+      <Image class="photo" src={elena} alt="Elena Korotkova" width={200} height={200} densities={[1, 2, 3]} />
       <div class="story">
         <p class="label">// about</p>
         <h2 id="about">Hi, I'm Elena</h2>
