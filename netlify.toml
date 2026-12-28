@@ -6,3 +6,11 @@
 [build.environment]
   # Same Node major version as Elena's Mac, so local and live builds match.
   NODE_VERSION = "26"
+
+# Send the site's netlify.app address to the real domain, so search engines see one copy.
+# Deploy previews have their own addresses and aren't affected.
+[[redirects]]
+  from = "https://soft-biscochitos-486e0d.netlify.app/*"
+  to = "https://www.gotomarketing.co.uk/:splat"
+  status = 301
+  force = true
