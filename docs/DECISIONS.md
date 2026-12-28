@@ -157,3 +157,13 @@ holds code, brand and decisions. DNS backups, original photos and contracts go i
 private Drive folder, and logins in a password manager.
 **Why:** small releases keep the site moving, links to other sites send visitors away,
 and the repo is about to become public.
+
+## 2026-12-28 — SEO, AEO and GEO are one project
+
+Getting found is one project: strategy and results in Notion, build work in GitHub
+issues labelled `seo`, released with the normal milestones. January covers the basics,
+light analytics, an AI search baseline and two case studies. We skip llms.txt, keyword
+meta tags and Google Analytics for now. The site keeps a favicon but gets no separate
+icon for phone home screens.
+**Why:** Google treats AI search as part of SEO, and first-hand content matters more
+than special files. Few people save a consultancy site to their home screen.
