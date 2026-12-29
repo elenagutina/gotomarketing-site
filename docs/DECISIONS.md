@@ -171,4 +171,5 @@ The repo shows how the site is built: decisions, PRs, previews and releases. Bef
 that, old brand source files were removed, and a few planning notes that aren't about
 the site were trimmed from this log. There is no open-source licence: the code is there
 to read, while the copy, photo and brand stay Gotomarketing's.
+The full git history, PRs, issues and releases stay, rather than starting from a clean copy.
 **Why:** a public repo is proof of how the work gets done, not a claim about it.
