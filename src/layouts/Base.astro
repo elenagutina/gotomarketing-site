@@ -20,6 +20,11 @@ const bookLink = Astro.url.pathname === '/' ? '#book' : '/book';
 // Made from brand/share-image.html. If the picture changes, give the file a new name:
 // LinkedIn and Slack keep the old one for a while otherwise.
 const shareImage = new URL('/share-1200x627.png', Astro.site);
+// Visitor counting without cookies: https://www.goatcounter.com. This is the first part of
+// the account's address (CODE.goatcounter.com), not a secret. Empty means nothing is counted.
+const goatcounterCode = '';
+// Netlify sets CONTEXT. Only the live site is counted, not previews or local builds.
+const countVisits = goatcounterCode !== '' && process.env.CONTEXT === 'production';
 ---
 
 <!doctype html>
@@ -67,7 +72,7 @@ const shareImage = new URL('/share-1200x627.png', Astro.site);
           <img src="/favicon.svg" alt="" width="30" height="30" />
           <span>Gotomarketing</span>
         </a>
-        <a href={bookLink} class="btn btn-small">Book a call</a>
+        <a href={bookLink} class="btn btn-small" data-goatcounter-click="book-header" data-goatcounter-title="Book button in the header">Book a call</a>
       </div>
     </header>
 
@@ -78,9 +83,21 @@ const shareImage = new URL('/share-1200x627.png', Astro.site);
     <footer class="site-footer">
       <div class="container footer">
         <span>© {new Date().getFullYear()} Gotomarketing</span>
-        <a href="https://www.linkedin.com/in/elenakorotkova">LinkedIn</a>
+        <span class="footer-links">
+          <a href="/privacy">Privacy</a>
+          <a href="https://www.linkedin.com/in/elenakorotkova">LinkedIn</a>
+        </span>
       </div>
     </footer>
+
+    {countVisits && (
+      <script
+        is:inline
+        async
+        src="https://gc.zgo.at/count.js"
+        data-goatcounter={`https://${goatcounterCode}.goatcounter.com/count`}
+      />
+    )}
   </body>
 </html>
 
@@ -122,4 +139,5 @@ const shareImage = new URL('/share-1200x627.png', Astro.site);
     font-size: 14px;
     color: var(--slate);
   }
+  .footer-links { display: inline-flex; gap: 24px; }
 </style>

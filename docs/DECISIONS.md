@@ -173,3 +173,11 @@ the site were trimmed from this log. There is no open-source licence: the code i
 to read, while the copy, photo and brand stay Gotomarketing's.
 The full git history, PRs, issues and releases stay, rather than starting from a clean copy.
 **Why:** a public repo is proof of how the work gets done, not a claim about it.
+
+## 2026-12-29 — GoatCounter for visitor numbers
+
+GoatCounter counts visits, clicks on the booking buttons and confirmed bookings, on the
+live site only. A new `/privacy` page says what is counted and how to opt out. We don't use
+Google Analytics for now; running Google Ads would be a reason to look again.
+**Why:** it's free for a site this size, sets no cookies and adds only a few kilobytes. It
+answers the questions we have now: how many people come, from where, and do they book.

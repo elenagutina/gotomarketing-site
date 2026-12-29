@@ -35,6 +35,12 @@ const CALENDLY_URL = `${CALENDLY_EVENT}?hide_event_type_details=1&hide_gdpr_bann
       { rootMargin: '800px 0px' },
     );
     observer.observe(el);
+
+    // Calendly tells the page when a call is booked. Count it, without any details of who booked.
+    window.addEventListener('message', (e) => {
+      if (e.origin !== 'https://calendly.com' || e.data?.event !== 'calendly.event_scheduled') return;
+      (window as any).goatcounter?.count?.({ path: 'call-booked', title: 'Call booked', event: true });
+    });
   }
 </script>
 
