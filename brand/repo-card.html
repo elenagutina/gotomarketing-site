@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- Source of docs/social-preview.png, the picture shown when someone shares the GitHub repo.
+     Upload it in the repo's Settings > General > Social preview. GitHub's template asks for
+     1280 x 640 with nothing important in the outer 80 px.
+     To export, run from the repo root:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+       --allow-file-access-from-files --virtual-time-budget=8000 --window-size=1280,640 \
+       --screenshot=docs/social-preview.png "file://$PWD/brand/repo-card.html" -->
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Montserrat:wght@700&display=block" rel="stylesheet" />
+    <style>
+      body {
+        position: relative;
+        width: 1280px;
+        height: 640px;
+        margin: 0;
+        overflow: hidden;
+        background: #fff;
+        color: #00112c;
+        font-family: Montserrat, sans-serif;
+        font-weight: 700;
+      }
+      .pattern {
+        position: absolute;
+        inset: 0;
+        background: url(logo/pattern-tile.svg) right top / 112px;
+        mask-image: linear-gradient(to right, transparent 84%, #000 100%);
+      }
+      .lockup {
+        position: absolute;
+        left: 84px;
+        top: 84px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        font-size: 42px;
+        letter-spacing: -0.015em;
+      }
+      .lockup img { width: 72px; height: 72px; }
+      h1 {
+        position: absolute;
+        left: 84px;
+        top: 218px;
+        margin: 0;
+        font-size: 82px;
+        line-height: 1.12;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+      }
+      p {
+        position: absolute;
+        left: 84px;
+        bottom: 84px;
+        margin: 0;
+        color: #7c419d;
+        font: 500 30px/1.4 "JetBrains Mono", monospace;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="pattern"></div>
+    <div class="lockup"><img src="logo/mark.svg" alt="" />Gotomarketing</div>
+    <h1>Vibe-coded and shipped<br />by a marketer.</h1>
+    <p>Yes, there's a decision log.<br />No engineers were consulted.</p>
+  </body>
+</html>
