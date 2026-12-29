@@ -53,8 +53,8 @@ pulls the domain connection forward into week 3.
 ## 2026-10-29 — Brand: Gotomarketing, with the ByteForge 8-bytes mark
 
 The brand and trading name is Gotomarketing, matching the domain and email. The
-8-bytes symbol from the unlaunched ByteForge brand carries over (originals in
-`brand/source-byteforge/`). The wordmark is reset to "Gotomarketing" in Montserrat.
+8-bytes symbol from the unlaunched ByteForge brand carries over (the original
+files were removed on 28 Dec 2026 and stay in the git history). The wordmark is reset to "Gotomarketing" in Montserrat.
 Starting palette: navy `#00112C` for text, purple `#7C419D` as the accent, on a
 light background.
 **Why:** one name across domain, email and brand. The mark means "built for
@@ -110,12 +110,10 @@ closes Tue 22 Dec. Home copy is drafted Wed 23 Dec and approved Thu 24 Dec. Whil
 it is in review, Claude builds the layout on a preview from the draft. On 4–7 Jan:
 the final Home build, QA, a DNS snapshot plus approval, then the cutover. The site
 also gets its own Calendly "Intro call" event (#11), replacing the Techstars one.
-Work HQ tasks for the Build stream now link to GitHub issues, and GitHub stays the
-source of truth for delivery.
+GitHub stays the source of truth for delivery.
 **Why:** a harder push, chosen by Elena. Copy approval is the single gate, and
-parallel build work removes the wait after it. Build goes to ~39% of the week for
-one week (share 30%, within +10), leaving room for the 31 Jan Work HQ goal: AI
-workflow showcase, 2 case studies, repo shareable, ByteForge retired.
+parallel build work removes the wait after it. This leaves room in January for the AI
+workflow showcase, two case studies and a public repo.
 
 ## 2026-12-22 — Category: Fractional GTM and product marketing lead for technical founders
 
@@ -125,8 +123,7 @@ core segment (with DevTools and SaaS), at least for now, so Home tells one story
 sprint (the "why now" trend) is skipped for v1: no evidence yet.
 **Why:** "AI-first tech products" would leave out the strongest proof (Qameta,
 flakiness.io). "Fractional CMO" suggests running an existing team, which is the
-weaker fit. "Product marketing" also matches Elena's full-time search, and the
-category still holds without "fractional".
+weaker fit. The category also still holds without "fractional".
 
 ## 2026-12-22 — Launch pulled forward to 23 Dec, then small numbered releases
 
@@ -146,7 +143,7 @@ it. `/book` stays as a direct link for emails and messages. Both use one compone
 which loads Calendly only when the visitor gets near it. There is no website-only
 event: the existing one is renamed and keeps its URL.
 **Why:** seeing free slots on the page removes a step before booking. One event keeps
-Calendly on the Free plan and the links already sent to Techstars founders working.
+setup simple and the links already sent out working.
 
 ## 2026-12-23 — Release plan to 29 January
 
@@ -167,3 +164,12 @@ meta tags and Google Analytics for now. The site keeps a favicon but gets no sep
 icon for phone home screens.
 **Why:** Google treats AI search as part of SEO, and first-hand content matters more
 than special files. Few people save a consultancy site to their home screen.
+
+## 2026-12-28 — The repo goes public
+
+The repo shows how the site is built: decisions, PRs, previews and releases. Before
+that, old brand source files were removed, and a few planning notes that aren't about
+the site were trimmed from this log. There is no open-source licence: the code is there
+to read, while the copy, photo and brand stay Gotomarketing's.
+The full git history, PRs, issues and releases stay, rather than starting from a clean copy.
+**Why:** a public repo is proof of how the work gets done, not a claim about it.
