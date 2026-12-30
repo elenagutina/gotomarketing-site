@@ -51,6 +51,10 @@ Communication style: dev-first company culture, pointed at a GTM lead. That mean
   drafted in the Copy Deck with the rest of the copy, and Astro's `<Image>` so files stay
   small. Key facts go in the page text too, never only in the picture. Check this in every
   PR that adds an image.
+- Readable for AI agents and search: pictures that mean something are `<img>`, not CSS
+  backgrounds. Text and links are in the built HTML, not added by JavaScript, because most
+  AI crawlers don't run it. Mock-ups and diagrams are real HTML text where possible, with a
+  caption or a sentence that says what they show.
 - No silent scope creep. New ideas go to the ideas backlog, not into the build.
 - Record meaningful decisions in `docs/DECISIONS.md` (date, decision, reason).
 - Git: small meaningful commits; explain what each important commit represents.
