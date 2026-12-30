@@ -22,7 +22,7 @@ const bookLink = Astro.url.pathname === '/' ? '#book' : '/book';
 const shareImage = new URL('/share-1200x627.png', Astro.site);
 // Visitor counting without cookies: https://www.goatcounter.com. This is the first part of
 // the account's address (CODE.goatcounter.com), not a secret. Empty means nothing is counted.
-const goatcounterCode = '';
+const goatcounterCode = 'gotomarketing';
 // Netlify sets CONTEXT. Only the live site is counted, not previews or local builds.
 const countVisits = goatcounterCode !== '' && process.env.CONTEXT === 'production';
 ---
