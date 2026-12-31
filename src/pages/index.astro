@@ -4,6 +4,7 @@
 import { Image, getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Calendar from '../components/Calendar.astro';
+import Showcase from '../components/Showcase.astro';
 import elena from '../assets/elena-korotkova.jpg';
 
 const situations = [
@@ -158,6 +159,8 @@ const structuredData = {
       </div>
     </div>
   </section>
+
+  <Showcase />
 
   <section class="band dark" aria-labelledby="experience">
     <div class="container split">

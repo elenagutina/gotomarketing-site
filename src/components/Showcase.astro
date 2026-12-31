@@ -1,0 +1,274 @@
+---
+// AI workflow showcase. Copy comes from the Copy Deck in Notion (Home, "AI workflow showcase"),
+// approved 31 Dec 2026. The product, posts and numbers are made up; the workflow is real.
+// The cards are HTML, not screenshots, so people, search engines and AI agents can read them.
+// No official logos, and the Slack card uses our own colours: Slack's brand terms ask sites
+// not to copy its look.
+---
+
+<section class="showcase" aria-labelledby="ai-workflow">
+  <div class="container">
+    <p class="label">// ai workflow</p>
+    <h2 id="ai-workflow">From a 3am complaint to a launch headline</h2>
+    <p class="sub">How I use AI to find the words your buyers already use.</p>
+
+    <ol class="steps" role="list">
+      <li class="is-active">
+        <div class="step">
+          <h3>AI listens</h3>
+          <p>Perplexity searches Reddit, Stack Overflow and Hacker News every day.</p>
+        </div>
+        <figure class="card">
+          <figcaption>Reddit + Stack Overflow</figcaption>
+          <div class="body threads">
+            <div class="post">
+              <p class="meta"><strong>r/threeamalerts</strong> · 9 hr. ago</p>
+              <p class="title">Anyone else drowning in alerts?</p>
+              <p>We bought the AI dashboard. Now I have two dashboards. Just tell me <mark>which alerts to ignore</mark>.</p>
+              <p class="pills">
+                <span class="votes">
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2 2.5 8.5h3V14h5V8.5h3z" /></svg>847<span class="sr"> upvotes</span>
+                </span>
+                <span>
+                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 3h11v8H7l-3 2.5V11H2.5z" /></svg>213<span class="sr"> comments</span>
+                </span>
+              </p>
+            </div>
+            <div class="question">
+              <p class="stats"><span>126 votes</span><span class="answers">14 answers</span><span>48k views</span></p>
+              <div>
+                <p class="link">How do I know <mark>which alerts to ignore</mark> at night?</p>
+                <p class="tags"><span>monitoring</span> <span>on-call</span></p>
+              </div>
+            </div>
+          </div>
+        </figure>
+      </li>
+
+      <li>
+        <div class="step">
+          <h3>Claude finds the pattern</h3>
+          <p>A brief lands in the team's Slack: what buyers keep saying and why it matters.</p>
+        </div>
+        <figure class="card">
+          <figcaption>Slack</figcaption>
+          <div class="body chat">
+            <div class="channels">
+              <p><strong>Acme</strong></p>
+              <ul>
+                <li># general</li>
+                <li># launch</li>
+                <li class="open"># market-signals</li>
+                <li># product</li>
+                <li># random</li>
+              </ul>
+            </div>
+            <div class="message">
+              <p class="room"># market-signals</p>
+              <p class="meta"><span class="avatar" aria-hidden="true">C</span><strong>Claude</strong> <span class="app">APP</span> 9:00 AM</p>
+              <p class="title">Weekly brief: one use case dominates</p>
+              <p>Most threads this week describe the same night: too many alerts, nobody sure <mark>which alerts to ignore</mark>.</p>
+              <p class="quote"><strong>For our messaging:</strong> We sell intelligence. They want silence.</p>
+              <p class="reply"><strong>Elena:</strong> on it</p>
+            </div>
+          </div>
+        </figure>
+      </li>
+
+      <li>
+        <div class="step">
+          <h3>I make the call</h3>
+          <p>Who it's for, what we say and what we leave out.</p>
+        </div>
+        <figure class="card">
+          <figcaption>Notion</figcaption>
+          <div class="body doc">
+            <p class="meta">Launch / Positioning</p>
+            <p class="page-title">Positioning</p>
+            <dl>
+              <dt>Status</dt><dd><span class="decided">Decided</span></dd>
+              <dt>Owner</dt><dd>Elena</dd>
+            </dl>
+            <p class="old"><del>The AI-powered observability platform for modern teams</del></p>
+            <p class="new"><ins>Know <mark>which alerts to ignore</mark></ins></p>
+            <p class="comment"><strong>Elena</strong><br />Nobody wakes up at 3am wanting a platform.</p>
+          </div>
+        </figure>
+      </li>
+
+      <li>
+        <div class="step">
+          <h3>You launch with it</h3>
+          <p>The words your buyers already use, on the day it counts.</p>
+        </div>
+        <figure class="card">
+          <figcaption>Product Hunt</figcaption>
+          <div class="body hunt">
+            <p class="title">Top products launching today</p>
+            <ol role="list">
+              <li class="ours">
+                <span class="icon" aria-hidden="true">A</span>
+                <p><strong>1. Acme Alerts</strong><br />Know <mark>which alerts to ignore</mark></p>
+                <span class="count"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>412<span class="sr"> upvotes</span></span>
+              </li>
+              <li>
+                <span class="icon" aria-hidden="true">Y</span>
+                <p><strong>2. Yet Another Dashboard</strong><br />A dashboard for your dashboards</p>
+                <span class="count"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>96<span class="sr"> upvotes</span></span>
+              </li>
+              <li>
+                <span class="icon" aria-hidden="true">S</span>
+                <p><strong>3. Agentic Synergy</strong><br />The AI-powered platform for modern teams</p>
+                <span class="count"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>41<span class="sr"> upvotes</span></span>
+              </li>
+            </ol>
+            <p class="comment"><strong>tired_sre</strong><br />Finally.</p>
+          </div>
+        </figure>
+      </li>
+    </ol>
+
+    <div class="after">
+      <p class="proof">On a real launch, this brief changed the product description. We led with the use case developers kept bringing up.</p>
+      <p class="small">Real workflow. Made-up product, posts and numbers.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Marks the step in the middle of the screen, so its card comes to the top of the pile.
+  // Without this script every card simply sits under its step.
+  const list = document.querySelector('.steps');
+  if (list && 'IntersectionObserver' in window) {
+    list.classList.add('pinned');
+    const steps = [...list.children];
+    const watcher = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          const current = entry.target.parentElement;
+          // The first card is already on top when the page loads, so it doesn't need to arrive.
+          if (current && !current.classList.contains('is-active')) list.classList.add('moving');
+          steps.forEach((step) => step.classList.toggle('is-active', step === current));
+        }
+      },
+      { rootMargin: '-50% 0px -50% 0px' },
+    );
+    list.querySelectorAll('.step').forEach((step) => watcher.observe(step));
+  }
+</script>
+
+<style>
+  .showcase { padding: clamp(56px, 8vw, 96px) 0; background: var(--paper); border-top: 1px solid var(--line); }
+  .label { margin: 0; }
+  h2 { font-size: clamp(27px, 3.6vw, 38px); line-height: 1.15; margin: 12px 0 0; text-wrap: balance; }
+  h3 { font-size: 22px; line-height: 1.25; }
+  .sub { color: var(--slate); font-size: 18px; margin: 18px 0 0; }
+  ol, ul { list-style: none; margin: 0; padding: 0; }
+
+  .steps { display: grid; gap: 48px; margin-top: 40px; }
+  .step p { color: var(--slate); margin: 8px 0 0; max-width: 28rem; }
+
+  .card {
+    margin: 20px 0 0;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+    font-size: 15px;
+    line-height: 1.5;
+    box-shadow: 0 12px 32px -16px rgb(0 17 44 / 0.22);
+  }
+  figcaption {
+    font: 500 13px/1 var(--font-mono);
+    color: var(--slate);
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--line);
+  }
+  .card p { margin: 0 0 10px; }
+  .card p:last-child { margin-bottom: 0; }
+  .body { padding: 20px; }
+  .title { font-weight: 600; font-size: 18px; line-height: 1.35; }
+  .meta { color: var(--slate); font-size: 14px; }
+  .meta strong { color: var(--ink); }
+  mark { background: var(--lavender-200); color: var(--ink); padding: 1px 4px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  .threads { background: #EEF0F4; display: grid; gap: 14px; }
+  .post, .question { background: var(--white); border-radius: 12px; padding: 16px; }
+  .pills { display: flex; gap: 8px; font-size: 13px; font-weight: 600; }
+  .pills > span { position: relative; display: inline-flex; align-items: center; gap: 5px; background: #EEF0F4; border-radius: 99px; padding: 4px 12px; }
+  .pills .votes { background: #FFE6DB; color: #A62D00; }
+  .question { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; border-top: 3px solid #F48024; border-radius: 4px; }
+  .stats { display: grid; align-content: start; justify-items: end; gap: 4px; font-size: 13px; color: var(--slate); }
+  .answers { border: 1px solid #2F6F44; color: #2F6F44; border-radius: 3px; padding: 0 6px; }
+  .link { color: #0A5CA8; font-size: 16px; }
+  .tags span { display: inline-block; background: #E3ECF3; color: #2C5877; font-size: 13px; border-radius: 4px; padding: 1px 7px; }
+
+  .chat { font-size: 16px; padding: 0; display: grid; grid-template-columns: 148px minmax(0, 1fr); }
+  .channels { background: var(--ink); color: var(--lavender-200); padding: 18px 8px; font-size: 13px; }
+  .channels p { color: var(--white); font-size: 16px; padding: 0 8px; }
+  .channels li { padding: 4px 8px; white-space: nowrap; }
+  .channels .open { background: var(--lavender-200); color: var(--ink); border-radius: 6px; font-weight: 600; }
+  .message { padding: 0 20px 20px; }
+  .card .room { font-weight: 700; border-bottom: 1px solid var(--line); margin: 0 -20px 16px; padding: 14px 20px; }
+  .avatar { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 8px; border-radius: 6px; background: var(--purple-700); color: var(--white); font-weight: 700; }
+  .app { background: var(--line); color: var(--ink); font-size: 11px; font-weight: 600; border-radius: 3px; padding: 2px 4px; }
+  .quote { border-left: 4px solid var(--purple-700); padding-left: 12px; }
+  .card .reply { font-size: 14px; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 16px; }
+
+  .doc { padding: 20px clamp(20px, 5vw, 40px) 24px; }
+  .card .page-title { font: 700 28px/1.2 var(--font-display); margin: 12px 0; }
+  dl { display: grid; grid-template-columns: 88px 1fr; gap: 6px; font-size: 14px; margin: 0 0 16px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  dt { color: var(--slate); }
+  dd { margin: 0; }
+  .decided { background: #DBEDDB; color: #1C3829; border-radius: 4px; padding: 2px 8px; }
+  .old { color: #A32D2D; font-size: 17px; }
+  .new { font-size: 22px; font-weight: 600; line-height: 1.35; }
+  ins { text-decoration: none; }
+  .card .comment { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; padding: 10px 14px; margin-top: 16px; font-size: 14px; }
+
+  .hunt li { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .hunt li p { margin: 0; }
+  .hunt .ours { background: #FFF3EF; margin: 0 -20px; padding: 14px 20px; }
+  .icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 10px; background: var(--lavender-100); color: var(--purple-700); font: 700 18px/1 var(--font-display); }
+  .ours .icon { background: var(--ink); color: var(--white); }
+  .count { position: relative; display: grid; justify-items: center; min-width: 48px; border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; font-size: 13px; font-weight: 600; line-height: 1.3; }
+  .ours .count { border-color: #C93F2B; color: #B23421; background: var(--white); }
+
+  .after { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--line); }
+  .proof { font-size: 20px; line-height: 1.45; font-weight: 600; max-width: 42rem; margin: 0; }
+  .small { font: 500 13px/1.5 var(--font-mono); color: var(--slate); margin: 14px 0 0; }
+
+  /* Phones: the channel list becomes one line, so the message keeps its width. */
+  @media (max-width: 520px) {
+    .chat { grid-template-columns: minmax(0, 1fr); }
+    .channels { padding: 12px; }
+    .channels p, .channels li:not(.open) { display: none; }
+    .channels .open { display: inline-block; }
+    .room { display: none; }
+    .message { padding-top: 16px; }
+  }
+
+  /* Wide, tall-enough screens: steps scroll on the left, the pile of cards stays put. */
+  @media (min-width: 900px) and (min-height: 600px) {
+    .pinned { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); grid-template-rows: repeat(4, auto); gap: 0 clamp(40px, 6vw, 80px); }
+    .pinned > li { display: contents; }
+    .pinned .step { grid-column: 1; min-height: min(62vh, 520px); display: flex; flex-direction: column; justify-content: center; border-left: 3px solid var(--line); padding-left: 24px; }
+    .pinned .step h3 { color: var(--slate); }
+    .pinned .is-active .step { border-color: var(--purple-700); }
+    .pinned .is-active .step h3, .pinned .is-active .step p { color: var(--ink); }
+    .pinned .card { grid-area: 1 / 2 / 5 / 3; align-self: start; position: sticky; top: calc(50vh - 210px); height: 420px; margin: 0; z-index: 1; display: flex; flex-direction: column; }
+    .pinned .body { flex: 1; align-content: start; }
+    .pinned > li:nth-child(odd):not(.is-active) .card { transform: rotate(-2deg); }
+    .pinned > li:nth-child(even):not(.is-active) .card { transform: rotate(2deg); }
+    .pinned > .is-active .card { z-index: 2; }
+    .pinned .chat { align-content: stretch; }
+  }
+  @media (min-width: 900px) and (min-height: 600px) and (prefers-reduced-motion: no-preference) {
+    .pinned .step { transition: border-color 0.3s; }
+    .moving > .is-active .card { animation: arrive 0.35s ease-out; }
+    @keyframes arrive { from { transform: translateY(28px) rotate(2deg); } }
+  }
+</style>
