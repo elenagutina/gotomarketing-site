@@ -199,3 +199,6 @@ story. They don't move. Vote counts are purple, because red reads as a drop, and
 are set near public figures for real launches and questions.
 **Why:** the right side of the Hero looked empty, and this shows the work before anyone
 scrolls. Reusing one story keeps the page about one idea, with no invented client data.
+
+In the same change, step 3 of the showcase now lists the ideas that were turned down and why.
+**Why:** anyone can set up the AI steps. Choosing what to say, and what to drop, is the work.
