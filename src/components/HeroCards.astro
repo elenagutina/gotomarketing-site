@@ -1,6 +1,7 @@
 ---
 // Small card stack for the Hero. Every word is taken from the approved showcase copy
 // (Copy Deck, Home, "AI workflow showcase"): change it there first, then here and in Showcase.astro.
+// The caption is for screen readers and AI agents only, so the cards don't compete with the headline.
 // HTML, not a picture, so search engines and AI agents can read it. No official logos.
 ---
 
@@ -23,14 +24,11 @@
       <p>Know <mark>which alerts to ignore</mark></p>
     </div>
   </div>
-  <figcaption>
-    <a href="#ai-workflow">From a 3am complaint to a launch headline</a>
-    <span>Real workflow. Made-up product, posts and numbers.</span>
-  </figcaption>
+  <figcaption class="sr">Example with a made-up product: a buyer's complaint becomes the launch headline.</figcaption>
 </figure>
 
 <style>
-  .stack { margin: 0; width: 100%; max-width: 400px; }
+  .stack { position: relative; margin: 0; width: 100%; max-width: 400px; }
   .cards { display: grid; }
   .card {
     position: relative;
@@ -61,10 +59,6 @@
   .first strong { padding: 2px 9px; border-radius: 99px; background: var(--lavender-200); color: var(--ink); font: 700 14px/1.4 var(--font-display); }
   .decided { background: #DBEDDB; color: #1C3829; border-radius: 4px; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  figcaption { position: relative; margin-top: 20px; padding: 10px 14px; background: var(--white); border-radius: 8px; font-size: 15px; line-height: 1.45; }
-  figcaption a { font-weight: 600; }
-  figcaption span { display: block; margin-top: 2px; color: var(--slate); font-size: 13px; }
-  @media (max-width: 980px) { figcaption { padding: 0; background: none; } }
   @media (max-width: 420px) {
     .card { width: 92%; padding-inline: 14px; font-size: 14px; }
     .card .title { font-size: 16px; }
