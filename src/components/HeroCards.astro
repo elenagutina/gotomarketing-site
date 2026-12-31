@@ -7,18 +7,19 @@
 <figure class="stack">
   <div class="cards">
     <div class="card">
-      <p class="tool">Reddit <span class="votes"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2 2.5 8.5h3V14h5V8.5h3z" /></svg>847<span class="sr"> upvotes</span></span></p>
+      <p class="tool"><span><span class="sr">Reddit, </span>r/threeamalerts</span> <span class="votes"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2 2.5 8.5h3V14h5V8.5h3z" /></svg>847<span class="sr"> upvotes</span></span></p>
       <p class="title">Anyone else drowning in alerts?</p>
       <p>Just tell me <mark>which alerts to ignore</mark>.</p>
     </div>
     <div class="card">
-      <p class="tool">Notion <span class="decided">Decided</span></p>
+      <p class="tool"><span><span class="sr">Notion, </span>Launch / Positioning</span> <span class="decided">Decided</span></p>
       <p class="old"><del>The AI-powered observability platform for modern teams</del></p>
       <p class="title">Know <mark>which alerts to ignore</mark></p>
     </div>
     <div class="card">
-      <p class="tool">Product Hunt <span class="count"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>412<span class="sr"> upvotes</span></span></p>
-      <p class="title">1. Acme Alerts</p>
+      <p class="tool">Product Hunt <span class="votes"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>412<span class="sr"> upvotes</span></span></p>
+      <p class="first"><strong>#1</strong> Product of the Day</p>
+      <p class="title">Acme Alerts</p>
       <p>Know <mark>which alerts to ignore</mark></p>
     </div>
   </div>
@@ -52,9 +53,12 @@
   .card .old { color: #A32D2D; margin-bottom: 4px; font-size: 14px; }
   mark { background: var(--lavender-200); color: var(--ink); padding: 1px 4px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
   svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; }
-  .votes, .count, .decided { position: relative; display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border-radius: 99px; font: 600 12px/1.5 var(--font-body, inherit); }
-  .votes { background: #FFE6DB; color: #A62D00; }
-  .count { border: 1px solid #C93F2B; color: #B23421; border-radius: 6px; }
+  /* Purple, not the orange-red of the original sites: on a small card red reads as a drop. */
+  .tool > span:first-child { position: relative; }
+  .votes, .decided { position: relative; display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border-radius: 99px; font: 600 12px/1.5 var(--font-body, inherit); }
+  .votes { background: var(--lavender-100); color: var(--purple-700); }
+  .card .first { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 8px; padding: 3px 12px 3px 3px; border-radius: 99px; background: var(--ink); color: var(--white); font-size: 13px; font-weight: 600; }
+  .first strong { padding: 2px 9px; border-radius: 99px; background: var(--lavender-200); color: var(--ink); font: 700 14px/1.4 var(--font-display); }
   .decided { background: #DBEDDB; color: #1C3829; border-radius: 4px; }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   figcaption { position: relative; margin-top: 20px; padding: 10px 14px; background: var(--white); border-radius: 8px; font-size: 15px; line-height: 1.45; }

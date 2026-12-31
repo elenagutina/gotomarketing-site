@@ -194,7 +194,8 @@ would not. Slack's brand terms ask websites not to copy its look.
 ## 2026-12-31 — The Hero cards are a short version of the showcase
 
 Three small cards beside the Hero text (Reddit, Notion, Product Hunt) show the same phrase
-going from complaint to headline. They link down to the AI showcase and use only words
-already approved for it. They don't move.
+going from complaint to headline. They link down to the AI showcase and tell the same
+story. They don't move. Vote counts are purple, because red reads as a drop, and the numbers
+are set near public figures for real launches and questions.
 **Why:** the right side of the Hero looked empty, and this shows the work before anyone
 scrolls. Reusing one story keeps the page about one idea, with no invented client data.

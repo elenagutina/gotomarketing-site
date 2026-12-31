@@ -35,7 +35,7 @@
               </p>
             </div>
             <div class="question">
-              <p class="stats"><span>126 votes</span><span class="answers">14 answers</span><span>48k views</span></p>
+              <p class="stats"><span>22 votes</span><span class="answers">4 answers</span><span>48k views</span></p>
               <div>
                 <p class="link">How do I know <mark>which alerts to ignore</mark> at night?</p>
                 <p class="tags"><span>monitoring</span> <span>on-call</span></p>
@@ -69,6 +69,7 @@
               <p class="title">Weekly brief: one use case dominates</p>
               <p>Most threads this week describe the same night: too many alerts, nobody sure <mark>which alerts to ignore</mark>.</p>
               <p class="quote"><strong>For our messaging:</strong> We sell intelligence. They want silence.</p>
+              <p class="reactions"><span><span aria-hidden="true">👀</span> 4<span class="sr"> eyes reactions</span></span> <span><span aria-hidden="true">🌙</span> 6<span class="sr"> moon reactions</span></span></p>
               <p class="reply"><strong>Elena:</strong> on it</p>
             </div>
           </div>
@@ -114,12 +115,12 @@
               <li>
                 <span class="icon" aria-hidden="true">Y</span>
                 <p><strong>2. Yet Another Dashboard</strong><br />A dashboard for your dashboards</p>
-                <span class="count"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>96<span class="sr"> upvotes</span></span>
+                <span class="count"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>309<span class="sr"> upvotes</span></span>
               </li>
               <li>
                 <span class="icon" aria-hidden="true">S</span>
                 <p><strong>3. Agentic Synergy</strong><br />The AI-powered platform for modern teams</p>
-                <span class="count"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>41<span class="sr"> upvotes</span></span>
+                <span class="count"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>251<span class="sr"> upvotes</span></span>
               </li>
             </ol>
             <p class="comment"><strong>tired_sre</strong><br />Finally.</p>
@@ -216,6 +217,8 @@
   .avatar { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 8px; border-radius: 6px; background: var(--purple-700); color: var(--white); font-weight: 700; }
   .app { background: var(--line); color: var(--ink); font-size: 11px; font-weight: 600; border-radius: 3px; padding: 2px 4px; }
   .quote { border-left: 4px solid var(--purple-700); padding-left: 12px; }
+  .reactions { display: flex; gap: 6px; font-size: 13px; line-height: 1.5; }
+  .reactions > span { position: relative; background: var(--lavender-50); border: 1px solid var(--lavender-200); border-radius: 99px; padding: 1px 9px; }
   .card .reply { font-size: 14px; border-top: 1px solid var(--line); padding-top: 12px; margin-top: 16px; }
 
   .doc { padding: 20px clamp(20px, 5vw, 40px) 24px; }
@@ -259,7 +262,7 @@
     .pinned .step h3 { color: var(--slate); }
     .pinned .is-active .step { border-color: var(--purple-700); }
     .pinned .is-active .step h3, .pinned .is-active .step p { color: var(--ink); }
-    .pinned .card { grid-area: 1 / 2 / 5 / 3; align-self: start; position: sticky; top: calc(50vh - 210px); height: 420px; margin: 0; z-index: 1; display: flex; flex-direction: column; }
+    .pinned .card { grid-area: 1 / 2 / 5 / 3; align-self: start; position: sticky; top: calc(50vh - 226px); height: 452px; margin: 0; z-index: 1; display: flex; flex-direction: column; }
     .pinned .body { flex: 1; align-content: start; }
     .pinned > li:nth-child(odd):not(.is-active) .card { transform: rotate(-2deg); }
     .pinned > li:nth-child(even):not(.is-active) .card { transform: rotate(2deg); }
