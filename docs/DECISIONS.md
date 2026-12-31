@@ -190,3 +190,11 @@ numbers are made up, and the section says so. The cards are HTML with each tool'
 text and no official logos. The Slack card uses our own colours.
 **Why:** it shows judgement as well as tools, which a story about building this website
 would not. Slack's brand terms ask websites not to copy its look.
+
+## 2026-12-31 — The Hero cards are a short version of the showcase
+
+Three small cards beside the Hero text (Reddit, Notion, Product Hunt) show the same phrase
+going from complaint to headline. They link down to the AI showcase and use only words
+already approved for it. They don't move.
+**Why:** the right side of the Hero looked empty, and this shows the work before anyone
+scrolls. Reusing one story keeps the page about one idea, with no invented client data.
