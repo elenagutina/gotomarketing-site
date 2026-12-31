@@ -181,3 +181,12 @@ live site only. A new `/privacy` page says what is counted and how to opt out. W
 Google Analytics for now; running Google Ads would be a reason to look again.
 **Why:** it's free for a site this size, sets no cookies and adds only a few kilobytes. It
 answers the questions we have now: how many people come, from where, and do they book.
+
+## 2026-12-31 — The AI showcase follows one complaint to a launch headline
+
+Home gets a four-step section between Services and Experience: AI listens, Claude finds the
+pattern, Elena decides, the founder launches. The workflow is real; the product, posts and
+numbers are made up, and the section says so. The cards are HTML with each tool's name in
+text and no official logos. The Slack card uses our own colours.
+**Why:** it shows judgement as well as tools, which a story about building this website
+would not. Slack's brand terms ask websites not to copy its look.
