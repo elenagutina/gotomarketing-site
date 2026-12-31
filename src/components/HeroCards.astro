@@ -1,0 +1,72 @@
+---
+// Small card stack for the Hero. Every word is taken from the approved showcase copy
+// (Copy Deck, Home, "AI workflow showcase"): change it there first, then here and in Showcase.astro.
+// HTML, not a picture, so search engines and AI agents can read it. No official logos.
+---
+
+<figure class="stack">
+  <div class="cards">
+    <div class="card">
+      <p class="tool"><span><span class="sr">Reddit, </span>r/threeamalerts</span> <span class="votes"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2 2.5 8.5h3V14h5V8.5h3z" /></svg>847<span class="sr"> upvotes</span></span></p>
+      <p class="title">Anyone else drowning in alerts?</p>
+      <p>Just tell me <mark>which alerts to ignore</mark>.</p>
+    </div>
+    <div class="card">
+      <p class="tool"><span><span class="sr">Notion, </span>Launch / Positioning</span> <span class="decided">Decided</span></p>
+      <p class="old"><del>The AI-powered observability platform for modern teams</del></p>
+      <p class="title">Know <mark>which alerts to ignore</mark></p>
+    </div>
+    <div class="card">
+      <p class="tool">Product Hunt <span class="votes"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3 14 13H2z" /></svg>412<span class="sr"> upvotes</span></span></p>
+      <p class="first"><strong>#1</strong> Product of the Day</p>
+      <p class="title">Acme Alerts</p>
+      <p>Know <mark>which alerts to ignore</mark></p>
+    </div>
+  </div>
+  <figcaption>
+    <a href="#ai-workflow">From a 3am complaint to a launch headline</a>
+    <span>Real workflow. Made-up product, posts and numbers.</span>
+  </figcaption>
+</figure>
+
+<style>
+  .stack { margin: 0; width: 100%; max-width: 400px; }
+  .cards { display: grid; }
+  .card {
+    position: relative;
+    width: 84%;
+    padding: 14px 18px 18px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 12px 32px -16px rgb(0 17 44 / 0.3);
+    font-size: 15px;
+    line-height: 1.45;
+  }
+  /* Each card overlaps only the empty bottom edge of the one before it. */
+  .card:nth-child(1) { transform: rotate(-2deg); }
+  .card:nth-child(2) { justify-self: end; margin-top: -8px; transform: rotate(1.5deg); }
+  .card:nth-child(3) { margin-top: -8px; transform: rotate(-1deg); }
+  .card p { margin: 0; }
+  .card .tool { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; font: 500 13px/1.4 var(--font-mono); color: var(--slate); }
+  .card .title { font-weight: 600; font-size: 17px; line-height: 1.35; }
+  .card .old { color: #A32D2D; margin-bottom: 4px; font-size: 14px; }
+  mark { background: var(--lavender-200); color: var(--ink); padding: 1px 4px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; }
+  /* Purple, not the orange-red of the original sites: on a small card red reads as a drop. */
+  .tool > span:first-child { position: relative; }
+  .votes, .decided { position: relative; display: inline-flex; align-items: center; gap: 4px; padding: 2px 9px; border-radius: 99px; font: 600 12px/1.5 var(--font-body, inherit); }
+  .votes { background: var(--lavender-100); color: var(--purple-700); }
+  .card .first { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 8px; padding: 3px 12px 3px 3px; border-radius: 99px; background: var(--ink); color: var(--white); font-size: 13px; font-weight: 600; }
+  .first strong { padding: 2px 9px; border-radius: 99px; background: var(--lavender-200); color: var(--ink); font: 700 14px/1.4 var(--font-display); }
+  .decided { background: #DBEDDB; color: #1C3829; border-radius: 4px; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  figcaption { position: relative; margin-top: 20px; padding: 10px 14px; background: var(--white); border-radius: 8px; font-size: 15px; line-height: 1.45; }
+  figcaption a { font-weight: 600; }
+  figcaption span { display: block; margin-top: 2px; color: var(--slate); font-size: 13px; }
+  @media (max-width: 980px) { figcaption { padding: 0; background: none; } }
+  @media (max-width: 420px) {
+    .card { width: 92%; padding-inline: 14px; font-size: 14px; }
+    .card .title { font-size: 16px; }
+  }
+</style>
